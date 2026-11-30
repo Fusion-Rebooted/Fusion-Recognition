@@ -1,6 +1,6 @@
 #!/bin/sh
 cd "$(dirname "$0")/.."   # run from repo root wherever called from
-# Tower labeler: drag a box, click the piece's picture. Needs labeling/thumbs/ (last cell of notebooks/test_real.ipynb).
-# Saves the same JSON as X-AnyLabeling, so you can still open labeling/tower_labels/ there to fix boxes:
-#   .venv-label/bin/xanylabeling --filename labeling/towers --output labeling/tower_labels --labels labeling/tower_classes.txt --nodata --autosave --no-auto-update-check
-exec .venv/bin/python scripts/tower_labeler.py
+# Tower labeler = X-AnyLabeling (move/resize boxes, pick a class from labeling/tower_classes.txt). Photos: labeling/towers/, boxes saved to labeling/tower_labels/.
+# Pre-fill a photo first with: .venv/bin/python scripts/prelabel_tower.py "<name in real/>"
+# (The old tk labeler, scripts/tower_labeler.py, cannot move or resize boxes and needs labeling/thumbs/.)
+exec .venv-label/bin/xanylabeling --filename labeling/towers --output labeling/tower_labels --labels labeling/tower_classes.txt --nodata --autosave --no-auto-update-check

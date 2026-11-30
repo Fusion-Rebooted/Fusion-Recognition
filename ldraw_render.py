@@ -2,6 +2,11 @@
 # Reads the plain-text LDraw files in ldraw/ (download: https://library.ldraw.org/library/updates/complete.zip) and draws on the GPU.
 import os, re, functools, numpy as np, cv2, moderngl
 
+# Render with Mesa (software, llvmpipe), not the NVIDIA EGL path: that path segfaults (exit 139) whenever other processes hold CUDA contexts on the GPU, which every notebook kernel does here.
+# Same shader, same picture; about 0.4 s per 700 px scene. Set GL_GPU=1 to use the GPU again. Must be set before the first context is made.
+if not os.environ.get('GL_GPU') and os.path.exists('/usr/share/glvnd/egl_vendor.d/50_mesa.json'):
+    os.environ.setdefault('__EGL_VENDOR_LIBRARY_FILENAMES', '/usr/share/glvnd/egl_vendor.d/50_mesa.json'); os.environ.setdefault('LIBGL_ALWAYS_SOFTWARE', '1')   # both are needed: with only the first, eglInitialize fails
+
 LD = 'ldraw'
 
 @functools.lru_cache(None)
@@ -138,7 +143,7 @@ def _profile(width, rng):
     else: h = np.where((x < width // 4) | (x >= width - width // 4), 0.45 * base, base)
     return np.maximum(h, 48).astype(int)
 
-def make_tower(parts, rng, width=None, height=None, plate=False):
+def make_tower(parts, rng, width=None, height=None, plate=False, mono=0.0):
     """parts: list of (part, ldraw_color). The real towers are flat walls: ONE stud thick, `width` studs wide (random 6-16 if None), stacked bottom-up,
     with a random height profile (`height`: LDU per column or a number). Each tower prefers 1-3 colors, like the real ones.
     Returns bricks = dicts(part, color, i, j, rot, w, d, base, h). Always fills the lowest gap with a random piece that fits it (so no overlaps, no floating).
@@ -146,7 +151,8 @@ def make_tower(parts, rng, width=None, height=None, plate=False):
     top edge is ragged (tall pieces overshoot); fine for occlusion data, upgrade for exact layouts."""
     width = int(rng.integers(6, (12 if plate else GRID) + 1)) if width is None else width   # plate=True: the 12-stud base plate limits the width
     hv = _profile(width, rng) if height is None else np.broadcast_to(np.asarray(height), (width,))
-    allc = sorted({int(c) for _, c in parts}); pal = set(rng.choice(allc, size=int(rng.integers(1, 4)), replace=False).tolist())
+    allc = sorted({int(c) for _, c in parts}); pal = set(rng.choice(allc, size=1 if mono and rng.random() < mono else int(rng.integers(1, 4)), replace=False).tolist())   # mono: chance of a ONE-colour tower (grey on grey: the hard case for cutting)
+    used = {}   # element -> times used in this tower
     hm, out, choices = np.zeros(width, int), [], []   # hm: height of the top surface per stud column, LDU
     for part, col in parts:
         ext = _dims(part)[1]; sx, sz = int(np.ceil(ext[0] / 20 - .1)), int(np.ceil(ext[2] / 20 - .1))
@@ -158,7 +164,8 @@ def make_tower(parts, rng, width=None, height=None, plate=False):
         while x + run < width and hm[x + run] == hm[x]: run += 1
         fits = [c for c in choices if c[3] <= run]; assert fits, f'no 1-stud-thick piece fits a gap of {run} studs'
         mine = [c for c in fits if c[1] in pal]; pool = mine if mine and rng.random() < 0.8 else fits   # mostly the tower's own colors
-        part, col, rot, w, h = pool[rng.integers(len(pool))]; base = int(hm[x]); hm[x:x + w] = base + h
+        els = sorted({(c[0], c[1]) for c in pool}); wt = np.array([max(c[3] for c in pool if (c[0], c[1]) == e) ** 2 / (1 + used.get(e, 0)) ** 2 for e in els]); el = els[rng.choice(len(els), p=wt / wt.sum())]   # pick an ELEMENT (part + colour), not a rotation, each used ~once like in the real set; weight by width squared: long parts only fit wide gaps, a flat pick starves them
+        sub = [c for c in pool if (c[0], c[1]) == el]; part, col, rot, w, h = sub[rng.integers(len(sub))]; used[el] = used.get(el, 0) + 1; base = int(hm[x]); hm[x:x + w] = base + h
         out.append(dict(part=part, color=col, i=x, j=0, rot=rot, w=w, d=1, base=base, h=h))
     for a, A in enumerate(out):   # self-check: no two bricks share space
         for B in out[:a]:

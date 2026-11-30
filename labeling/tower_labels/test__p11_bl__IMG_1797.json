@@ -1,0 +1,2036 @@
+{
+  "version": "4.3.3",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          480.0,
+          514.0
+        ],
+        [
+          479.0,
+          521.0
+        ],
+        [
+          486.0,
+          531.0
+        ],
+        [
+          484.0,
+          568.0
+        ],
+        [
+          478.0,
+          572.0
+        ],
+        [
+          478.0,
+          593.0
+        ],
+        [
+          600.0,
+          596.0
+        ],
+        [
+          599.0,
+          582.0
+        ],
+        [
+          595.0,
+          574.0
+        ],
+        [
+          590.0,
+          571.0
+        ],
+        [
+          594.0,
+          533.0
+        ],
+        [
+          602.0,
+          529.0
+        ],
+        [
+          603.0,
+          526.0
+        ],
+        [
+          601.0,
+          517.0
+        ],
+        [
+          596.0,
+          512.0
+        ],
+        [
+          590.0,
+          509.0
+        ],
+        [
+          540.0,
+          509.0
+        ],
+        [
+          537.0,
+          511.0
+        ],
+        [
+          532.0,
+          509.0
+        ],
+        [
+          514.0,
+          509.0
+        ],
+        [
+          510.0,
+          511.0
+        ],
+        [
+          504.0,
+          511.0
+        ],
+        [
+          502.0,
+          509.0
+        ],
+        [
+          485.0,
+          509.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          387.0,
+          164.0
+        ],
+        [
+          387.0,
+          246.0
+        ],
+        [
+          422.0,
+          249.0
+        ],
+        [
+          452.0,
+          249.0
+        ],
+        [
+          454.0,
+          241.0
+        ],
+        [
+          455.0,
+          165.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          549.0,
+          377.0
+        ],
+        [
+          550.0,
+          411.0
+        ],
+        [
+          612.0,
+          412.0
+        ],
+        [
+          613.0,
+          377.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          385.0,
+          409.0
+        ],
+        [
+          385.0,
+          444.0
+        ],
+        [
+          414.0,
+          446.0
+        ],
+        [
+          449.0,
+          445.0
+        ],
+        [
+          449.0,
+          409.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          387.0,
+          250.0
+        ],
+        [
+          387.0,
+          288.0
+        ],
+        [
+          453.0,
+          290.0
+        ],
+        [
+          452.0,
+          250.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          418.0,
+          372.0
+        ],
+        [
+          418.0,
+          407.0
+        ],
+        [
+          483.0,
+          409.0
+        ],
+        [
+          482.0,
+          372.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          309.0,
+          271.0
+        ],
+        [
+          310.0,
+          285.0
+        ],
+        [
+          321.0,
+          287.0
+        ],
+        [
+          385.0,
+          287.0
+        ],
+        [
+          385.0,
+          247.0
+        ],
+        [
+          352.0,
+          246.0
+        ],
+        [
+          347.0,
+          243.0
+        ],
+        [
+          340.0,
+          243.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          485.0,
+          374.0
+        ],
+        [
+          485.0,
+          410.0
+        ],
+        [
+          547.0,
+          411.0
+        ],
+        [
+          547.0,
+          374.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          451.0,
+          412.0
+        ],
+        [
+          450.0,
+          483.0
+        ],
+        [
+          474.0,
+          485.0
+        ],
+        [
+          485.0,
+          484.0
+        ],
+        [
+          490.0,
+          468.0
+        ],
+        [
+          498.0,
+          454.0
+        ],
+        [
+          517.0,
+          436.0
+        ],
+        [
+          522.0,
+          435.0
+        ],
+        [
+          527.0,
+          431.0
+        ],
+        [
+          565.0,
+          431.0
+        ],
+        [
+          579.0,
+          440.0
+        ],
+        [
+          582.0,
+          437.0
+        ],
+        [
+          587.0,
+          438.0
+        ],
+        [
+          596.0,
+          447.0
+        ],
+        [
+          600.0,
+          454.0
+        ],
+        [
+          603.0,
+          466.0
+        ],
+        [
+          600.0,
+          513.0
+        ],
+        [
+          605.0,
+          522.0
+        ],
+        [
+          636.0,
+          521.0
+        ],
+        [
+          641.0,
+          475.0
+        ],
+        [
+          641.0,
+          455.0
+        ],
+        [
+          643.0,
+          452.0
+        ],
+        [
+          644.0,
+          453.0
+        ],
+        [
+          644.0,
+          419.0
+        ],
+        [
+          642.0,
+          416.0
+        ],
+        [
+          615.0,
+          416.0
+        ],
+        [
+          611.0,
+          414.0
+        ],
+        [
+          498.0,
+          413.0
+        ],
+        [
+          482.0,
+          411.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          350.0,
+          558.0
+        ],
+        [
+          350.0,
+          591.0
+        ],
+        [
+          413.0,
+          591.0
+        ],
+        [
+          413.0,
+          558.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          646.0,
+          336.0
+        ],
+        [
+          647.0,
+          375.0
+        ],
+        [
+          663.0,
+          377.0
+        ],
+        [
+          717.0,
+          377.0
+        ],
+        [
+          717.0,
+          363.0
+        ],
+        [
+          712.0,
+          361.0
+        ],
+        [
+          715.0,
+          363.0
+        ],
+        [
+          714.0,
+          367.0
+        ],
+        [
+          712.0,
+          368.0
+        ],
+        [
+          694.0,
+          349.0
+        ],
+        [
+          691.0,
+          343.0
+        ],
+        [
+          689.0,
+          343.0
+        ],
+        [
+          682.0,
+          335.0
+        ],
+        [
+          676.0,
+          335.0
+        ],
+        [
+          674.0,
+          333.0
+        ],
+        [
+          675.0,
+          329.0
+        ],
+        [
+          653.0,
+          329.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          455.0,
+          252.0
+        ],
+        [
+          455.0,
+          291.0
+        ],
+        [
+          529.0,
+          291.0
+        ],
+        [
+          529.0,
+          284.0
+        ],
+        [
+          527.0,
+          280.0
+        ],
+        [
+          501.0,
+          252.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          318.0,
+          288.0
+        ],
+        [
+          318.0,
+          326.0
+        ],
+        [
+          377.0,
+          327.0
+        ],
+        [
+          467.0,
+          332.0
+        ],
+        [
+          520.0,
+          332.0
+        ],
+        [
+          522.0,
+          330.0
+        ],
+        [
+          522.0,
+          295.0
+        ],
+        [
+          518.0,
+          294.0
+        ],
+        [
+          475.0,
+          294.0
+        ],
+        [
+          446.0,
+          291.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          311.0,
+          316.0
+        ],
+        [
+          279.0,
+          317.0
+        ],
+        [
+          242.0,
+          349.0
+        ],
+        [
+          241.0,
+          363.0
+        ],
+        [
+          243.0,
+          365.0
+        ],
+        [
+          318.0,
+          365.0
+        ],
+        [
+          318.0,
+          329.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          279.0,
+          373.0
+        ],
+        [
+          279.0,
+          405.0
+        ],
+        [
+          375.0,
+          405.0
+        ],
+        [
+          388.0,
+          407.0
+        ],
+        [
+          415.0,
+          407.0
+        ],
+        [
+          416.0,
+          405.0
+        ],
+        [
+          415.0,
+          370.0
+        ],
+        [
+          376.0,
+          368.0
+        ],
+        [
+          285.0,
+          368.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          344.0,
+          205.0
+        ],
+        [
+          344.0,
+          241.0
+        ],
+        [
+          351.0,
+          245.0
+        ],
+        [
+          385.0,
+          246.0
+        ],
+        [
+          385.0,
+          206.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          386.0,
+          65.0
+        ],
+        [
+          386.0,
+          116.0
+        ],
+        [
+          389.0,
+          119.0
+        ],
+        [
+          457.0,
+          120.0
+        ],
+        [
+          458.0,
+          67.0
+        ],
+        [
+          456.0,
+          64.0
+        ],
+        [
+          447.0,
+          61.0
+        ],
+        [
+          433.0,
+          61.0
+        ],
+        [
+          423.0,
+          65.0
+        ],
+        [
+          417.0,
+          61.0
+        ],
+        [
+          392.0,
+          61.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          277.0,
+          407.0
+        ],
+        [
+          278.0,
+          416.0
+        ],
+        [
+          305.0,
+          443.0
+        ],
+        [
+          350.0,
+          443.0
+        ],
+        [
+          349.0,
+          407.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          457.0,
+          168.0
+        ],
+        [
+          457.0,
+          208.0
+        ],
+        [
+          487.0,
+          208.0
+        ],
+        [
+          489.0,
+          206.0
+        ],
+        [
+          489.0,
+          168.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          416.0,
+          486.0
+        ],
+        [
+          417.0,
+          520.0
+        ],
+        [
+          478.0,
+          521.0
+        ],
+        [
+          478.0,
+          486.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          352.0,
+          408.0
+        ],
+        [
+          352.0,
+          444.0
+        ],
+        [
+          382.0,
+          444.0
+        ],
+        [
+          383.0,
+          408.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          496.0,
+          66.0
+        ],
+        [
+          487.0,
+          74.0
+        ],
+        [
+          487.0,
+          89.0
+        ],
+        [
+          491.0,
+          91.0
+        ],
+        [
+          491.0,
+          111.0
+        ],
+        [
+          494.0,
+          123.0
+        ],
+        [
+          532.0,
+          123.0
+        ],
+        [
+          533.0,
+          103.0
+        ],
+        [
+          530.0,
+          99.0
+        ],
+        [
+          533.0,
+          97.0
+        ],
+        [
+          533.0,
+          72.0
+        ],
+        [
+          525.0,
+          66.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          312.0,
+          482.0
+        ],
+        [
+          313.0,
+          517.0
+        ],
+        [
+          328.0,
+          519.0
+        ],
+        [
+          349.0,
+          518.0
+        ],
+        [
+          349.0,
+          483.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          310.0,
+          64.0
+        ],
+        [
+          309.0,
+          116.0
+        ],
+        [
+          354.0,
+          115.0
+        ],
+        [
+          356.0,
+          107.0
+        ],
+        [
+          362.0,
+          103.0
+        ],
+        [
+          362.0,
+          71.0
+        ],
+        [
+          352.0,
+          59.0
+        ],
+        [
+          347.0,
+          57.0
+        ],
+        [
+          321.0,
+          57.0
+        ],
+        [
+          316.0,
+          62.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          415.0,
+          558.0
+        ],
+        [
+          415.0,
+          593.0
+        ],
+        [
+          475.0,
+          594.0
+        ],
+        [
+          477.0,
+          573.0
+        ],
+        [
+          476.0,
+          558.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          347.0,
+          162.0
+        ],
+        [
+          347.0,
+          203.0
+        ],
+        [
+          385.0,
+          204.0
+        ],
+        [
+          386.0,
+          162.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          614.0,
+          413.0
+        ],
+        [
+          646.0,
+          414.0
+        ],
+        [
+          661.0,
+          398.0
+        ],
+        [
+          677.0,
+          386.0
+        ],
+        [
+          678.0,
+          377.0
+        ],
+        [
+          614.0,
+          377.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          456.0,
+          209.0
+        ],
+        [
+          456.0,
+          251.0
+        ],
+        [
+          493.0,
+          251.0
+        ],
+        [
+          493.0,
+          209.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          318.0,
+          446.0
+        ],
+        [
+          318.0,
+          480.0
+        ],
+        [
+          320.0,
+          481.0
+        ],
+        [
+          365.0,
+          481.0
+        ],
+        [
+          391.0,
+          483.0
+        ],
+        [
+          449.0,
+          482.0
+        ],
+        [
+          449.0,
+          450.0
+        ],
+        [
+          446.0,
+          447.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          351.0,
+          484.0
+        ],
+        [
+          351.0,
+          520.0
+        ],
+        [
+          414.0,
+          519.0
+        ],
+        [
+          413.0,
+          484.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          448.0,
+          523.0
+        ],
+        [
+          448.0,
+          556.0
+        ],
+        [
+          475.0,
+          556.0
+        ],
+        [
+          478.0,
+          546.0
+        ],
+        [
+          478.0,
+          523.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          493.0,
+          123.0
+        ],
+        [
+          492.0,
+          170.0
+        ],
+        [
+          502.0,
+          170.0
+        ],
+        [
+          503.0,
+          168.0
+        ],
+        [
+          522.0,
+          168.0
+        ],
+        [
+          523.0,
+          170.0
+        ],
+        [
+          532.0,
+          170.0
+        ],
+        [
+          535.0,
+          149.0
+        ],
+        [
+          533.0,
+          123.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          603.0,
+          524.0
+        ],
+        [
+          603.0,
+          558.0
+        ],
+        [
+          605.0,
+          560.0
+        ],
+        [
+          632.0,
+          560.0
+        ],
+        [
+          636.0,
+          542.0
+        ],
+        [
+          636.0,
+          525.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          292.0,
+          592.0
+        ],
+        [
+          292.0,
+          615.0
+        ],
+        [
+          317.0,
+          617.0
+        ],
+        [
+          319.0,
+          619.0
+        ],
+        [
+          320.0,
+          626.0
+        ],
+        [
+          324.0,
+          628.0
+        ],
+        [
+          491.0,
+          631.0
+        ],
+        [
+          532.0,
+          630.0
+        ],
+        [
+          532.0,
+          596.0
+        ],
+        [
+          439.0,
+          595.0
+        ],
+        [
+          431.0,
+          593.0
+        ],
+        [
+          415.0,
+          594.0
+        ],
+        [
+          400.0,
+          592.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          538.0,
+          597.0
+        ],
+        [
+          539.0,
+          630.0
+        ],
+        [
+          586.0,
+          632.0
+        ],
+        [
+          603.0,
+          630.0
+        ],
+        [
+          600.0,
+          627.0
+        ],
+        [
+          600.0,
+          609.0
+        ],
+        [
+          603.0,
+          602.0
+        ],
+        [
+          614.0,
+          605.0
+        ],
+        [
+          621.0,
+          619.0
+        ],
+        [
+          631.0,
+          623.0
+        ],
+        [
+          631.0,
+          634.0
+        ],
+        [
+          664.0,
+          634.0
+        ],
+        [
+          664.0,
+          597.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          668.0,
+          583.0
+        ],
+        [
+          658.0,
+          567.0
+        ],
+        [
+          642.0,
+          552.0
+        ],
+        [
+          637.0,
+          553.0
+        ],
+        [
+          636.0,
+          557.0
+        ],
+        [
+          631.0,
+          562.0
+        ],
+        [
+          607.0,
+          562.0
+        ],
+        [
+          600.0,
+          557.0
+        ],
+        [
+          600.0,
+          554.0
+        ],
+        [
+          601.0,
+          595.0
+        ],
+        [
+          668.0,
+          595.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          278.0,
+          576.0
+        ],
+        [
+          278.0,
+          584.0
+        ],
+        [
+          289.0,
+          588.0
+        ],
+        [
+          304.0,
+          590.0
+        ],
+        [
+          349.0,
+          590.0
+        ],
+        [
+          349.0,
+          556.0
+        ],
+        [
+          320.0,
+          556.0
+        ],
+        [
+          316.0,
+          547.0
+        ],
+        [
+          305.0,
+          547.0
+        ],
+        [
+          285.0,
+          565.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          311.0,
+          118.0
+        ],
+        [
+          311.0,
+          164.0
+        ],
+        [
+          314.0,
+          166.0
+        ],
+        [
+          317.0,
+          165.0
+        ],
+        [
+          315.0,
+          163.0
+        ],
+        [
+          317.0,
+          160.0
+        ],
+        [
+          383.0,
+          159.0
+        ],
+        [
+          388.0,
+          162.0
+        ],
+        [
+          414.0,
+          162.0
+        ],
+        [
+          455.0,
+          165.0
+        ],
+        [
+          460.0,
+          160.0
+        ],
+        [
+          463.0,
+          160.0
+        ],
+        [
+          466.0,
+          165.0
+        ],
+        [
+          487.0,
+          165.0
+        ],
+        [
+          489.0,
+          162.0
+        ],
+        [
+          490.0,
+          112.0
+        ],
+        [
+          482.0,
+          109.0
+        ],
+        [
+          466.0,
+          111.0
+        ],
+        [
+          458.0,
+          120.0
+        ],
+        [
+          454.0,
+          122.0
+        ],
+        [
+          389.0,
+          119.0
+        ],
+        [
+          385.0,
+          115.0
+        ],
+        [
+          384.0,
+          109.0
+        ],
+        [
+          359.0,
+          109.0
+        ],
+        [
+          353.0,
+          116.0
+        ],
+        [
+          350.0,
+          117.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          316.0,
+          520.0
+        ],
+        [
+          316.0,
+          551.0
+        ],
+        [
+          320.0,
+          555.0
+        ],
+        [
+          406.0,
+          557.0
+        ],
+        [
+          416.0,
+          555.0
+        ],
+        [
+          439.0,
+          557.0
+        ],
+        [
+          444.0,
+          556.0
+        ],
+        [
+          445.0,
+          554.0
+        ],
+        [
+          445.0,
+          527.0
+        ],
+        [
+          443.0,
+          521.0
+        ],
+        [
+          418.0,
+          521.0
+        ],
+        [
+          416.0,
+          524.0
+        ],
+        [
+          412.0,
+          521.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          509.0,
+          326.0
+        ],
+        [
+          509.0,
+          331.0
+        ],
+        [
+          514.0,
+          333.0
+        ],
+        [
+          509.0,
+          334.0
+        ],
+        [
+          509.0,
+          371.0
+        ],
+        [
+          545.0,
+          372.0
+        ],
+        [
+          549.0,
+          374.0
+        ],
+        [
+          565.0,
+          373.0
+        ],
+        [
+          599.0,
+          375.0
+        ],
+        [
+          641.0,
+          375.0
+        ],
+        [
+          646.0,
+          372.0
+        ],
+        [
+          646.0,
+          336.0
+        ],
+        [
+          641.0,
+          333.0
+        ],
+        [
+          639.0,
+          328.0
+        ],
+        [
+          630.0,
+          326.0
+        ],
+        [
+          622.0,
+          327.0
+        ],
+        [
+          616.0,
+          333.0
+        ],
+        [
+          611.0,
+          333.0
+        ],
+        [
+          606.0,
+          326.0
+        ],
+        [
+          589.0,
+          326.0
+        ],
+        [
+          587.0,
+          330.0
+        ],
+        [
+          585.0,
+          329.0
+        ],
+        [
+          586.0,
+          326.0
+        ],
+        [
+          555.0,
+          326.0
+        ],
+        [
+          554.0,
+          329.0
+        ],
+        [
+          549.0,
+          332.0
+        ],
+        [
+          545.0,
+          331.0
+        ],
+        [
+          543.0,
+          326.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          319.0,
+          329.0
+        ],
+        [
+          319.0,
+          366.0
+        ],
+        [
+          384.0,
+          367.0
+        ],
+        [
+          393.0,
+          369.0
+        ],
+        [
+          446.0,
+          369.0
+        ],
+        [
+          446.0,
+          331.0
+        ],
+        [
+          400.0,
+          329.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          415.0,
+          522.0
+        ],
+        [
+          415.0,
+          557.0
+        ],
+        [
+          468.0,
+          557.0
+        ],
+        [
+          476.0,
+          555.0
+        ],
+        [
+          478.0,
+          543.0
+        ],
+        [
+          478.0,
+          522.0
+        ],
+        [
+          448.0,
+          522.0
+        ],
+        [
+          447.0,
+          524.0
+        ],
+        [
+          445.0,
+          522.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "points": [
+        [
+          318.0,
+          520.0
+        ],
+        [
+          318.0,
+          554.0
+        ],
+        [
+          322.0,
+          556.0
+        ],
+        [
+          349.0,
+          555.0
+        ],
+        [
+          349.0,
+          520.0
+        ]
+      ],
+      "group_id": null,
+      "description": "cutter guess",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "../towers/test__p11_bl__IMG_1797.png",
+  "imageData": null,
+  "imageHeight": 750,
+  "imageWidth": 1000
+}

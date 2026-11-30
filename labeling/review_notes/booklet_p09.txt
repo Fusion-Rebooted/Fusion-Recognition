@@ -1,0 +1,14 @@
+# p09
+22 = 4490 Light Bluish Gray ; above 463    # the four 4490 arches (22, 26, 35, 27): only the arch row, not the blocks under their legs
+26 = 4490 Light Bluish Gray ; above 463
+35 = 4490 Light Bluish Gray ; above 463
+27 = 4490 Light Bluish Gray ; above 463
+add 268,463,380,535 = 3004 Light Bluish Gray   # under the arches: the three middle blocks are the same as 41 (3004); 39 is the left-end 3005
+add 442,463,555,535 = 3004 Light Bluish Gray
+add 792,463,846,535 = 3005 Light Bluish Gray   # right-end 3005 under the 4th arch
+add 795,188,852,253 = 3005 Light Bluish Gray ; cut 2   # grey 3005 on the right half arch (2), unlabeled
+33+37+38 = merge 3004 Tan                      # jumbled: one 3004, same as 28
+add 203,884,265,955 = 3040b Light Bluish Gray  # left of 32, unlabeled
+40 = delete                                    # right foot: one 3005 and one 3040b, both grey
+add 677,884,735,955 = 3005 Light Bluish Gray
+add 735,884 792,884 838,925 870,965 870,992 790,992 790,955 735,955 = 3040b Light Bluish Gray

@@ -1,0 +1,2758 @@
+{
+  "version": "4.3.3",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "17_60481_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          151.0,
+          378.0
+        ],
+        [
+          108.0,
+          378.0
+        ],
+        [
+          104.0,
+          382.0
+        ],
+        [
+          103.0,
+          389.0
+        ],
+        [
+          99.0,
+          394.0
+        ],
+        [
+          88.0,
+          393.0
+        ],
+        [
+          22.0,
+          537.0
+        ],
+        [
+          8.0,
+          563.0
+        ],
+        [
+          7.0,
+          591.0
+        ],
+        [
+          154.0,
+          590.0
+        ],
+        [
+          165.0,
+          588.0
+        ],
+        [
+          165.0,
+          395.0
+        ],
+        [
+          156.0,
+          392.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 60481 Dark Green 0.98 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "18_3040b_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          250.0,
+          593.3951612903226
+        ],
+        [
+          251.0,
+          687.3951612903226
+        ],
+        [
+          404.0,
+          687.3951612903226
+        ],
+        [
+          411.0,
+          685.3951612903226
+        ],
+        [
+          411.0,
+          670.3951612903226
+        ],
+        [
+          332.0,
+          593.3951612903226
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3040b Dark Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "17_60481_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          188.0,
+          378.0
+        ],
+        [
+          184.0,
+          389.0
+        ],
+        [
+          179.0,
+          394.0
+        ],
+        [
+          169.0,
+          396.0
+        ],
+        [
+          169.0,
+          588.0
+        ],
+        [
+          173.0,
+          590.0
+        ],
+        [
+          331.0,
+          591.0
+        ],
+        [
+          331.0,
+          574.0
+        ],
+        [
+          307.0,
+          528.0
+        ],
+        [
+          248.0,
+          397.0
+        ],
+        [
+          236.0,
+          390.0
+        ],
+        [
+          232.0,
+          378.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 60481 Dark Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          497.0,
+          784.0
+        ],
+        [
+          497.0,
+          880.0
+        ],
+        [
+          657.0,
+          878.0
+        ],
+        [
+          657.0,
+          784.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "23_3062b_Reddish_Brown",
+      "score": null,
+      "points": [
+        [
+          337.0,
+          690.0
+        ],
+        [
+          337.0,
+          762.0
+        ],
+        [
+          342.0,
+          766.0
+        ],
+        [
+          343.0,
+          778.0
+        ],
+        [
+          347.0,
+          781.0
+        ],
+        [
+          404.0,
+          780.0
+        ],
+        [
+          405.0,
+          771.0
+        ],
+        [
+          410.0,
+          762.0
+        ],
+        [
+          410.0,
+          690.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3062b Reddish Brown 0.95 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "28_60607_Pearl_Gold",
+      "score": null,
+      "points": [
+        [
+          175.0,
+          709.0
+        ],
+        [
+          175.0,
+          944.0
+        ],
+        [
+          313.0,
+          946.0
+        ],
+        [
+          314.0,
+          705.0
+        ],
+        [
+          192.0,
+          705.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 60607 Pearl Gold 0.95 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "28_60607_Pearl_Gold",
+      "score": null,
+      "points": [
+        [
+          22.0,
+          705.0
+        ],
+        [
+          22.0,
+          945.0
+        ],
+        [
+          157.0,
+          946.0
+        ],
+        [
+          163.0,
+          944.0
+        ],
+        [
+          163.0,
+          711.0
+        ],
+        [
+          157.0,
+          705.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 60607 Pearl Gold 0.95 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "31_3010_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          662.0,
+          784.0
+        ],
+        [
+          662.0,
+          879.0
+        ],
+        [
+          664.0,
+          882.0
+        ],
+        [
+          701.0,
+          882.0
+        ],
+        [
+          723.0,
+          879.0
+        ],
+        [
+          739.0,
+          882.0
+        ],
+        [
+          979.0,
+          882.0
+        ],
+        [
+          981.0,
+          766.0
+        ],
+        [
+          961.0,
+          766.0
+        ],
+        [
+          960.0,
+          770.0
+        ],
+        [
+          965.0,
+          777.0
+        ],
+        [
+          958.0,
+          781.0
+        ],
+        [
+          877.0,
+          785.0
+        ],
+        [
+          828.0,
+          783.0
+        ],
+        [
+          743.0,
+          785.0
+        ],
+        [
+          734.0,
+          782.0
+        ],
+        [
+          734.0,
+          775.0
+        ],
+        [
+          734.0,
+          781.0
+        ],
+        [
+          727.0,
+          782.0
+        ],
+        [
+          722.0,
+          776.0
+        ],
+        [
+          723.0,
+          766.0
+        ],
+        [
+          670.0,
+          766.0
+        ],
+        [
+          672.0,
+          769.0
+        ],
+        [
+          671.0,
+          775.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3010 Light Bluish Gray 0.94 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "23_3062b_Reddish_Brown",
+      "score": null,
+      "points": [
+        [
+          337.0,
+          783.0
+        ],
+        [
+          337.0,
+          860.0
+        ],
+        [
+          340.0,
+          863.0
+        ],
+        [
+          341.0,
+          880.0
+        ],
+        [
+          402.0,
+          880.0
+        ],
+        [
+          410.0,
+          860.0
+        ],
+        [
+          410.0,
+          784.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3062b Reddish Brown 0.93 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "14_3005_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          2.0,
+          593.0
+        ],
+        [
+          2.0,
+          688.0
+        ],
+        [
+          80.0,
+          689.0
+        ],
+        [
+          86.0,
+          687.0
+        ],
+        [
+          87.0,
+          592.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Dark Green 0.92 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "15_3004_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          581.0,
+          881.0
+        ],
+        [
+          581.0,
+          979.0
+        ],
+        [
+          737.0,
+          979.0
+        ],
+        [
+          737.0,
+          881.0
+        ],
+        [
+          654.0,
+          881.0
+        ],
+        [
+          645.0,
+          879.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Dark Green 0.92 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          90.0,
+          594.0
+        ],
+        [
+          90.0,
+          689.0
+        ],
+        [
+          244.0,
+          690.0
+        ],
+        [
+          246.0,
+          688.0
+        ],
+        [
+          246.0,
+          594.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "35_4460b_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          901.0,
+          390.0
+        ],
+        [
+          841.0,
+          391.0
+        ],
+        [
+          821.0,
+          395.0
+        ],
+        [
+          775.0,
+          539.0
+        ],
+        [
+          748.0,
+          632.0
+        ],
+        [
+          742.0,
+          646.0
+        ],
+        [
+          742.0,
+          680.0
+        ],
+        [
+          900.0,
+          679.0
+        ],
+        [
+          901.0,
+          499.0
+        ],
+        [
+          899.0,
+          465.0
+        ],
+        [
+          902.0,
+          409.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 4460b Light Bluish Gray 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "44_6182_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          740.0,
+          887.0
+        ],
+        [
+          740.0,
+          952.0
+        ],
+        [
+          742.0,
+          962.0
+        ],
+        [
+          749.0,
+          977.0
+        ],
+        [
+          803.0,
+          983.0
+        ],
+        [
+          812.0,
+          982.0
+        ],
+        [
+          815.0,
+          980.0
+        ],
+        [
+          817.0,
+          946.0
+        ],
+        [
+          823.0,
+          931.0
+        ],
+        [
+          843.0,
+          917.0
+        ],
+        [
+          863.0,
+          915.0
+        ],
+        [
+          876.0,
+          918.0
+        ],
+        [
+          890.0,
+          928.0
+        ],
+        [
+          898.0,
+          947.0
+        ],
+        [
+          900.0,
+          972.0
+        ],
+        [
+          898.0,
+          1001.0
+        ],
+        [
+          899.0,
+          1076.0
+        ],
+        [
+          905.0,
+          1078.0
+        ],
+        [
+          980.0,
+          1076.0
+        ],
+        [
+          979.0,
+          885.0
+        ],
+        [
+          742.0,
+          885.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 6182 Light Bluish Gray 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          411.0,
+          880.0
+        ],
+        [
+          400.0,
+          882.0
+        ],
+        [
+          330.0,
+          882.0
+        ],
+        [
+          330.0,
+          980.0
+        ],
+        [
+          411.0,
+          980.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.90 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          833.0,
+          1060.0
+        ],
+        [
+          831.0,
+          1065.0
+        ],
+        [
+          833.0,
+          1071.0
+        ],
+        [
+          823.0,
+          1077.0
+        ],
+        [
+          821.0,
+          1084.0
+        ],
+        [
+          821.0,
+          1173.0
+        ],
+        [
+          978.0,
+          1173.0
+        ],
+        [
+          978.0,
+          1079.0
+        ],
+        [
+          976.0,
+          1077.0
+        ],
+        [
+          963.0,
+          1079.0
+        ],
+        [
+          903.0,
+          1079.0
+        ],
+        [
+          895.0,
+          1074.0
+        ],
+        [
+          887.0,
+          1073.0
+        ],
+        [
+          883.0,
+          1066.0
+        ],
+        [
+          884.0,
+          1060.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.90 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "38_15254_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          813.0,
+          1078.0
+        ],
+        [
+          745.0,
+          1079.0
+        ],
+        [
+          682.0,
+          1076.0
+        ],
+        [
+          589.0,
+          1076.0
+        ],
+        [
+          551.0,
+          1079.0
+        ],
+        [
+          433.0,
+          1077.0
+        ],
+        [
+          337.0,
+          1081.0
+        ],
+        [
+          335.0,
+          1100.0
+        ],
+        [
+          336.0,
+          1169.0
+        ],
+        [
+          333.0,
+          1176.0
+        ],
+        [
+          337.0,
+          1253.0
+        ],
+        [
+          345.0,
+          1269.0
+        ],
+        [
+          348.0,
+          1271.0
+        ],
+        [
+          400.0,
+          1272.0
+        ],
+        [
+          405.0,
+          1278.0
+        ],
+        [
+          386.0,
+          1283.0
+        ],
+        [
+          368.0,
+          1284.0
+        ],
+        [
+          358.0,
+          1282.0
+        ],
+        [
+          348.0,
+          1276.0
+        ],
+        [
+          343.0,
+          1279.0
+        ],
+        [
+          335.0,
+          1279.0
+        ],
+        [
+          333.0,
+          1275.0
+        ],
+        [
+          333.0,
+          1287.0
+        ],
+        [
+          411.0,
+          1287.0
+        ],
+        [
+          410.0,
+          1273.0
+        ],
+        [
+          413.0,
+          1267.0
+        ],
+        [
+          414.0,
+          1247.0
+        ],
+        [
+          417.0,
+          1236.0
+        ],
+        [
+          434.0,
+          1198.0
+        ],
+        [
+          456.0,
+          1170.0
+        ],
+        [
+          484.0,
+          1146.0
+        ],
+        [
+          508.0,
+          1133.0
+        ],
+        [
+          531.0,
+          1124.0
+        ],
+        [
+          559.0,
+          1118.0
+        ],
+        [
+          590.0,
+          1118.0
+        ],
+        [
+          631.0,
+          1128.0
+        ],
+        [
+          650.0,
+          1136.0
+        ],
+        [
+          688.0,
+          1161.0
+        ],
+        [
+          701.0,
+          1174.0
+        ],
+        [
+          717.0,
+          1197.0
+        ],
+        [
+          728.0,
+          1224.0
+        ],
+        [
+          734.0,
+          1244.0
+        ],
+        [
+          736.0,
+          1287.0
+        ],
+        [
+          810.0,
+          1287.0
+        ],
+        [
+          813.0,
+          1275.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 15254 Light Bluish Gray 0.90 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          758.0,
+          83.0
+        ],
+        [
+          751.0,
+          94.0
+        ],
+        [
+          739.0,
+          97.0
+        ],
+        [
+          739.0,
+          190.0
+        ],
+        [
+          754.0,
+          193.0
+        ],
+        [
+          816.0,
+          193.0
+        ],
+        [
+          816.0,
+          98.0
+        ],
+        [
+          805.0,
+          92.0
+        ],
+        [
+          803.0,
+          83.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.89 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "15_3004_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          741.0,
+          685.0
+        ],
+        [
+          741.0,
+          784.0
+        ],
+        [
+          902.0,
+          784.0
+        ],
+        [
+          902.0,
+          687.0
+        ],
+        [
+          900.0,
+          685.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Dark Green 0.89 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          740.0,
+          195.0
+        ],
+        [
+          740.0,
+          291.0
+        ],
+        [
+          820.0,
+          291.0
+        ],
+        [
+          820.0,
+          212.0
+        ],
+        [
+          818.0,
+          195.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.89 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          575.0,
+          880.0
+        ],
+        [
+          417.0,
+          882.0
+        ],
+        [
+          415.0,
+          886.0
+        ],
+        [
+          415.0,
+          976.0
+        ],
+        [
+          421.0,
+          977.0
+        ],
+        [
+          422.0,
+          980.0
+        ],
+        [
+          537.0,
+          980.0
+        ],
+        [
+          537.0,
+          978.0
+        ],
+        [
+          539.0,
+          980.0
+        ],
+        [
+          574.0,
+          980.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.87 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "14_3005_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          252.0,
+          1081.0
+        ],
+        [
+          252.0,
+          1174.0
+        ],
+        [
+          330.0,
+          1174.0
+        ],
+        [
+          333.0,
+          1170.0
+        ],
+        [
+          333.0,
+          1081.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Dark Green 0.86 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          172.0,
+          1175.0
+        ],
+        [
+          172.0,
+          1269.0
+        ],
+        [
+          331.0,
+          1269.0
+        ],
+        [
+          330.0,
+          1175.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.86 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "14_3005_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          917.0,
+          378.0
+        ],
+        [
+          915.0,
+          389.0
+        ],
+        [
+          903.0,
+          393.0
+        ],
+        [
+          903.0,
+          490.0
+        ],
+        [
+          984.0,
+          490.0
+        ],
+        [
+          985.0,
+          395.0
+        ],
+        [
+          982.0,
+          392.0
+        ],
+        [
+          970.0,
+          391.0
+        ],
+        [
+          967.0,
+          388.0
+        ],
+        [
+          967.0,
+          378.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Dark Green 0.86 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "34_3665_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          739.0,
+          292.0
+        ],
+        [
+          739.0,
+          309.0
+        ],
+        [
+          741.0,
+          314.0
+        ],
+        [
+          819.0,
+          391.0
+        ],
+        [
+          901.0,
+          391.0
+        ],
+        [
+          903.0,
+          388.0
+        ],
+        [
+          904.0,
+          380.0
+        ],
+        [
+          901.0,
+          379.0
+        ],
+        [
+          900.0,
+          312.0
+        ],
+        [
+          897.0,
+          292.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3665 Light Bluish Gray 0.85 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          409.0,
+          781.0
+        ],
+        [
+          409.0,
+          849.0
+        ],
+        [
+          411.0,
+          850.0
+        ],
+        [
+          409.0,
+          853.0
+        ],
+        [
+          409.0,
+          879.0
+        ],
+        [
+          415.0,
+          882.0
+        ],
+        [
+          494.0,
+          881.0
+        ],
+        [
+          494.0,
+          783.0
+        ],
+        [
+          479.0,
+          781.0
+        ],
+        [
+          480.0,
+          767.0
+        ],
+        [
+          430.0,
+          767.0
+        ],
+        [
+          422.0,
+          782.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.85 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          821.0,
+          1175.0
+        ],
+        [
+          821.0,
+          1269.0
+        ],
+        [
+          897.0,
+          1269.0
+        ],
+        [
+          898.0,
+          1175.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.85 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "14_3005_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          901.0,
+          1176.0
+        ],
+        [
+          902.0,
+          1270.0
+        ],
+        [
+          999.0,
+          1270.0
+        ],
+        [
+          999.0,
+          1193.0
+        ],
+        [
+          996.0,
+          1192.0
+        ],
+        [
+          985.0,
+          1176.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Dark Green 0.84 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          921.0,
+          85.0
+        ],
+        [
+          914.0,
+          95.0
+        ],
+        [
+          905.0,
+          97.0
+        ],
+        [
+          905.0,
+          194.0
+        ],
+        [
+          981.0,
+          194.0
+        ],
+        [
+          981.0,
+          100.0
+        ],
+        [
+          971.0,
+          96.0
+        ],
+        [
+          966.0,
+          85.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.84 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          499.0,
+          689.0
+        ],
+        [
+          499.0,
+          778.0
+        ],
+        [
+          501.0,
+          780.0
+        ],
+        [
+          516.0,
+          782.0
+        ],
+        [
+          656.0,
+          782.0
+        ],
+        [
+          656.0,
+          693.0
+        ],
+        [
+          654.0,
+          690.0
+        ],
+        [
+          648.0,
+          690.0
+        ],
+        [
+          643.0,
+          685.0
+        ],
+        [
+          641.0,
+          672.0
+        ],
+        [
+          619.0,
+          668.0
+        ],
+        [
+          594.0,
+          673.0
+        ],
+        [
+          588.0,
+          685.0
+        ],
+        [
+          575.0,
+          689.0
+        ],
+        [
+          566.0,
+          689.0
+        ],
+        [
+          561.0,
+          683.0
+        ],
+        [
+          559.0,
+          672.0
+        ],
+        [
+          531.0,
+          668.0
+        ],
+        [
+          515.0,
+          672.0
+        ],
+        [
+          512.0,
+          676.0
+        ],
+        [
+          512.0,
+          683.0
+        ],
+        [
+          507.0,
+          687.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.83 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "14_3005_Dark_Green",
+      "score": null,
+      "points": [
+        [
+          335.0,
+          1369.0
+        ],
+        [
+          335.0,
+          1465.0
+        ],
+        [
+          412.0,
+          1465.0
+        ],
+        [
+          414.0,
+          1463.0
+        ],
+        [
+          413.0,
+          1370.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Dark Green 0.82 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          91.0,
+          1367.0
+        ],
+        [
+          91.0,
+          1464.0
+        ],
+        [
+          109.0,
+          1466.0
+        ],
+        [
+          250.0,
+          1466.0
+        ],
+        [
+          248.0,
+          1463.0
+        ],
+        [
+          253.0,
+          1459.0
+        ],
+        [
+          253.0,
+          1373.0
+        ],
+        [
+          250.0,
+          1367.0
+        ],
+        [
+          229.0,
+          1369.0
+        ],
+        [
+          205.0,
+          1367.0
+        ],
+        [
+          177.0,
+          1369.0
+        ],
+        [
+          170.0,
+          1367.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.73 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "08_13965_Tan",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          1088.0
+        ],
+        [
+          0.0,
+          1161.0
+        ],
+        [
+          6.0,
+          1162.0
+        ],
+        [
+          31.0,
+          1186.0
+        ],
+        [
+          51.0,
+          1213.0
+        ],
+        [
+          64.0,
+          1239.0
+        ],
+        [
+          76.0,
+          1268.0
+        ],
+        [
+          84.0,
+          1298.0
+        ],
+        [
+          88.0,
+          1321.0
+        ],
+        [
+          90.0,
+          1364.0
+        ],
+        [
+          93.0,
+          1366.0
+        ],
+        [
+          161.0,
+          1367.0
+        ],
+        [
+          168.0,
+          1365.0
+        ],
+        [
+          168.0,
+          1175.0
+        ],
+        [
+          162.0,
+          1172.0
+        ],
+        [
+          128.0,
+          1171.0
+        ],
+        [
+          120.0,
+          1168.0
+        ],
+        [
+          124.0,
+          1157.0
+        ],
+        [
+          113.0,
+          1140.0
+        ],
+        [
+          113.0,
+          1128.0
+        ],
+        [
+          99.0,
+          1117.0
+        ],
+        [
+          92.0,
+          1118.0
+        ],
+        [
+          88.0,
+          1088.0
+        ],
+        [
+          74.0,
+          1100.0
+        ],
+        [
+          70.0,
+          1101.0
+        ],
+        [
+          58.0,
+          1100.0
+        ],
+        [
+          62.0,
+          1095.0
+        ],
+        [
+          60.0,
+          1092.0
+        ],
+        [
+          43.0,
+          1090.0
+        ],
+        [
+          35.0,
+          1092.0
+        ],
+        [
+          33.0,
+          1095.0
+        ],
+        [
+          38.0,
+          1099.0
+        ],
+        [
+          31.0,
+          1102.0
+        ],
+        [
+          24.0,
+          1113.0
+        ],
+        [
+          15.0,
+          1105.0
+        ],
+        [
+          16.0,
+          1100.0
+        ],
+        [
+          12.0,
+          1093.0
+        ],
+        [
+          13.0,
+          1088.0
+        ],
+        [
+          9.0,
+          1088.0
+        ],
+        [
+          10.0,
+          1093.0
+        ],
+        [
+          7.0,
+          1096.0
+        ],
+        [
+          4.0,
+          1094.0
+        ],
+        [
+          4.0,
+          1088.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 13965 Tan 0.69 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "05_3009_Tan",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          979.0
+        ],
+        [
+          0.0,
+          1078.0
+        ],
+        [
+          59.0,
+          1078.0
+        ],
+        [
+          117.0,
+          1075.0
+        ],
+        [
+          220.0,
+          1075.0
+        ],
+        [
+          249.0,
+          1078.0
+        ],
+        [
+          411.0,
+          1077.0
+        ],
+        [
+          417.0,
+          1073.0
+        ],
+        [
+          425.0,
+          1076.0
+        ],
+        [
+          446.0,
+          1076.0
+        ],
+        [
+          446.0,
+          998.0
+        ],
+        [
+          435.0,
+          992.0
+        ],
+        [
+          428.0,
+          991.0
+        ],
+        [
+          423.0,
+          1004.0
+        ],
+        [
+          417.0,
+          1006.0
+        ],
+        [
+          411.0,
+          989.0
+        ],
+        [
+          361.0,
+          985.0
+        ],
+        [
+          334.0,
+          987.0
+        ],
+        [
+          324.0,
+          984.0
+        ],
+        [
+          334.0,
+          981.0
+        ],
+        [
+          363.0,
+          979.0
+        ],
+        [
+          413.0,
+          979.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3009 Tan 0.67 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          904.0,
+          684.0
+        ],
+        [
+          904.0,
+          779.0
+        ],
+        [
+          984.0,
+          779.0
+        ],
+        [
+          986.0,
+          765.0
+        ],
+        [
+          992.0,
+          750.0
+        ],
+        [
+          992.0,
+          684.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.63 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          904.0,
+          491.0
+        ],
+        [
+          904.0,
+          597.0
+        ],
+        [
+          996.0,
+          597.0
+        ],
+        [
+          996.0,
+          491.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.60 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "43_4490_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          170.0,
+          1274.0
+        ],
+        [
+          170.0,
+          1367.0
+        ],
+        [
+          172.0,
+          1369.0
+        ],
+        [
+          251.0,
+          1369.0
+        ],
+        [
+          253.0,
+          1327.0
+        ],
+        [
+          256.0,
+          1319.0
+        ],
+        [
+          272.0,
+          1306.0
+        ],
+        [
+          295.0,
+          1303.0
+        ],
+        [
+          308.0,
+          1305.0
+        ],
+        [
+          316.0,
+          1310.0
+        ],
+        [
+          326.0,
+          1321.0
+        ],
+        [
+          332.0,
+          1334.0
+        ],
+        [
+          334.0,
+          1360.0
+        ],
+        [
+          337.0,
+          1366.0
+        ],
+        [
+          346.0,
+          1368.0
+        ],
+        [
+          405.0,
+          1368.0
+        ],
+        [
+          413.0,
+          1365.0
+        ],
+        [
+          412.0,
+          1274.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 4490 Light Bluish Gray 0.60 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          91.0,
+          1370.0
+        ],
+        [
+          91.0,
+          1463.0
+        ],
+        [
+          170.0,
+          1463.0
+        ],
+        [
+          170.0,
+          1370.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.59 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          90.0,
+          1078.0
+        ],
+        [
+          90.0,
+          1172.0
+        ],
+        [
+          247.0,
+          1172.0
+        ],
+        [
+          247.0,
+          1078.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.55 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "31_3010_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          510.0,
+          981.0
+        ],
+        [
+          510.0,
+          1077.0
+        ],
+        [
+          675.0,
+          1075.0
+        ],
+        [
+          708.0,
+          1077.0
+        ],
+        [
+          812.0,
+          1077.0
+        ],
+        [
+          812.0,
+          981.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3010 Light Bluish Gray 0.54 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "40_63864_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          4.0,
+          697.0
+        ],
+        [
+          4.0,
+          703.0
+        ],
+        [
+          6.0,
+          702.0
+        ],
+        [
+          11.0,
+          706.0
+        ],
+        [
+          17.0,
+          707.0
+        ],
+        [
+          241.0,
+          706.0
+        ],
+        [
+          241.0,
+          691.0
+        ],
+        [
+          5.0,
+          691.0
+        ],
+        [
+          7.0,
+          696.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 63864 Light Bluish Gray 0.47 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "44_6182_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          173.0,
+          1464.0
+        ],
+        [
+          242.0,
+          1464.0
+        ],
+        [
+          251.0,
+          1457.0
+        ],
+        [
+          247.0,
+          1444.0
+        ],
+        [
+          250.0,
+          1438.0
+        ],
+        [
+          252.0,
+          1411.0
+        ],
+        [
+          251.0,
+          1363.0
+        ],
+        [
+          253.0,
+          1327.0
+        ],
+        [
+          256.0,
+          1320.0
+        ],
+        [
+          273.0,
+          1306.0
+        ],
+        [
+          304.0,
+          1304.0
+        ],
+        [
+          317.0,
+          1311.0
+        ],
+        [
+          331.0,
+          1330.0
+        ],
+        [
+          335.0,
+          1362.0
+        ],
+        [
+          338.0,
+          1366.0
+        ],
+        [
+          347.0,
+          1368.0
+        ],
+        [
+          411.0,
+          1367.0
+        ],
+        [
+          413.0,
+          1365.0
+        ],
+        [
+          414.0,
+          1284.0
+        ],
+        [
+          412.0,
+          1274.0
+        ],
+        [
+          173.0,
+          1273.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 6182 Light Bluish Gray 0.46 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "44_6182_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          836.0,
+          181.0
+        ],
+        [
+          835.0,
+          194.0
+        ],
+        [
+          819.0,
+          197.0
+        ],
+        [
+          820.0,
+          269.0
+        ],
+        [
+          824.0,
+          292.0
+        ],
+        [
+          874.0,
+          295.0
+        ],
+        [
+          876.0,
+          297.0
+        ],
+        [
+          873.0,
+          300.0
+        ],
+        [
+          866.0,
+          300.0
+        ],
+        [
+          865.0,
+          302.0
+        ],
+        [
+          876.0,
+          305.0
+        ],
+        [
+          889.0,
+          304.0
+        ],
+        [
+          896.0,
+          291.0
+        ],
+        [
+          901.0,
+          256.0
+        ],
+        [
+          908.0,
+          245.0
+        ],
+        [
+          918.0,
+          237.0
+        ],
+        [
+          931.0,
+          241.0
+        ],
+        [
+          936.0,
+          241.0
+        ],
+        [
+          948.0,
+          235.0
+        ],
+        [
+          964.0,
+          237.0
+        ],
+        [
+          972.0,
+          249.0
+        ],
+        [
+          976.0,
+          262.0
+        ],
+        [
+          972.0,
+          268.0
+        ],
+        [
+          978.0,
+          272.0
+        ],
+        [
+          984.0,
+          301.0
+        ],
+        [
+          983.0,
+          320.0
+        ],
+        [
+          985.0,
+          326.0
+        ],
+        [
+          980.0,
+          359.0
+        ],
+        [
+          981.0,
+          368.0
+        ],
+        [
+          979.0,
+          371.0
+        ],
+        [
+          983.0,
+          377.0
+        ],
+        [
+          981.0,
+          384.0
+        ],
+        [
+          988.0,
+          391.0
+        ],
+        [
+          999.0,
+          395.0
+        ],
+        [
+          999.0,
+          194.0
+        ],
+        [
+          995.0,
+          193.0
+        ],
+        [
+          999.0,
+          192.0
+        ],
+        [
+          999.0,
+          181.0
+        ],
+        [
+          984.0,
+          181.0
+        ],
+        [
+          986.0,
+          189.0
+        ],
+        [
+          991.0,
+          194.0
+        ],
+        [
+          918.0,
+          196.0
+        ],
+        [
+          890.0,
+          195.0
+        ],
+        [
+          887.0,
+          193.0
+        ],
+        [
+          884.0,
+          181.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 6182 Light Bluish Gray 0.41 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "29_3005_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          903.0,
+          600.0
+        ],
+        [
+          903.0,
+          695.0
+        ],
+        [
+          994.0,
+          695.0
+        ],
+        [
+          994.0,
+          600.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Light Bluish Gray 0.34 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "30_3004_Light_Bluish_Gray",
+      "score": null,
+      "points": [
+        [
+          668.0,
+          765.0
+        ],
+        [
+          670.0,
+          777.0
+        ],
+        [
+          659.0,
+          793.0
+        ],
+        [
+          659.0,
+          873.0
+        ],
+        [
+          665.0,
+          880.0
+        ],
+        [
+          669.0,
+          882.0
+        ],
+        [
+          736.0,
+          882.0
+        ],
+        [
+          739.0,
+          880.0
+        ],
+        [
+          745.0,
+          882.0
+        ],
+        [
+          814.0,
+          882.0
+        ],
+        [
+          814.0,
+          783.0
+        ],
+        [
+          740.0,
+          785.0
+        ],
+        [
+          734.0,
+          781.0
+        ],
+        [
+          734.0,
+          775.0
+        ],
+        [
+          730.0,
+          782.0
+        ],
+        [
+          721.0,
+          777.0
+        ],
+        [
+          720.0,
+          764.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Light Bluish Gray 0.28 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "../towers/booklet_p06.png",
+  "imageData": null,
+  "imageHeight": 1478,
+  "imageWidth": 1000,
+  "description": ""
+}

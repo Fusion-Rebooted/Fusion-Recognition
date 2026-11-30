@@ -1,0 +1,4 @@
+43 = delete                    # left 3040b: redrawn with its slanted left edge (the old box was a plain rectangle)
+add 202,884 265,884 265,955 143,955 = 3040b Light Bluish Gray
+45 = delete                    # right 3040b: redrawn, ends at the bottom of its row instead of running into the base plate
+add 735,884 792,884 858,955 735,955 = 3040b Light Bluish Gray

@@ -1,0 +1,2401 @@
+{
+  "version": "4.3.3",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          65.0,
+          410.0
+        ],
+        [
+          65.0,
+          494.0
+        ],
+        [
+          206.0,
+          493.0
+        ],
+        [
+          208.0,
+          488.0
+        ],
+        [
+          208.0,
+          422.0
+        ],
+        [
+          205.0,
+          410.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.99 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          644.0,
+          150.0
+        ],
+        [
+          644.0,
+          222.0
+        ],
+        [
+          645.0,
+          219.0
+        ],
+        [
+          648.0,
+          220.0
+        ],
+        [
+          648.0,
+          229.0
+        ],
+        [
+          650.0,
+          231.0
+        ],
+        [
+          765.0,
+          232.0
+        ],
+        [
+          790.0,
+          230.0
+        ],
+        [
+          790.0,
+          147.0
+        ],
+        [
+          647.0,
+          147.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.98 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          501.0,
+          665.0
+        ],
+        [
+          501.0,
+          748.0
+        ],
+        [
+          504.0,
+          750.0
+        ],
+        [
+          643.0,
+          750.0
+        ],
+        [
+          643.0,
+          667.0
+        ],
+        [
+          575.0,
+          667.0
+        ],
+        [
+          571.0,
+          664.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.98 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          788.0,
+          492.0
+        ],
+        [
+          788.0,
+          577.0
+        ],
+        [
+          932.0,
+          578.0
+        ],
+        [
+          932.0,
+          495.0
+        ],
+        [
+          868.0,
+          495.0
+        ],
+        [
+          861.0,
+          491.0
+        ],
+        [
+          852.0,
+          492.0
+        ],
+        [
+          846.0,
+          485.0
+        ],
+        [
+          845.0,
+          478.0
+        ],
+        [
+          836.0,
+          475.0
+        ],
+        [
+          807.0,
+          476.0
+        ],
+        [
+          802.0,
+          480.0
+        ],
+        [
+          801.0,
+          488.0
+        ],
+        [
+          797.0,
+          492.0
+        ],
+        [
+          791.0,
+          490.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.97 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "23_3062b_Reddish_Brown",
+      "score": null,
+      "points": [
+        [
+          67.0,
+          234.0
+        ],
+        [
+          67.0,
+          301.0
+        ],
+        [
+          72.0,
+          304.0
+        ],
+        [
+          73.0,
+          318.0
+        ],
+        [
+          76.0,
+          320.0
+        ],
+        [
+          120.0,
+          320.0
+        ],
+        [
+          125.0,
+          318.0
+        ],
+        [
+          127.0,
+          305.0
+        ],
+        [
+          133.0,
+          298.0
+        ],
+        [
+          133.0,
+          241.0
+        ],
+        [
+          131.0,
+          234.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3062b Reddish Brown 0.97 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "13_15332_Black",
+      "score": null,
+      "points": [
+        [
+          208.0,
+          233.0
+        ],
+        [
+          208.0,
+          243.0
+        ],
+        [
+          211.0,
+          247.0
+        ],
+        [
+          224.0,
+          247.0
+        ],
+        [
+          230.0,
+          253.0
+        ],
+        [
+          229.0,
+          282.0
+        ],
+        [
+          224.0,
+          287.0
+        ],
+        [
+          220.0,
+          286.0
+        ],
+        [
+          217.0,
+          291.0
+        ],
+        [
+          217.0,
+          301.0
+        ],
+        [
+          221.0,
+          307.0
+        ],
+        [
+          226.0,
+          308.0
+        ],
+        [
+          229.0,
+          312.0
+        ],
+        [
+          232.0,
+          361.0
+        ],
+        [
+          231.0,
+          366.0
+        ],
+        [
+          224.0,
+          370.0
+        ],
+        [
+          224.0,
+          377.0
+        ],
+        [
+          221.0,
+          380.0
+        ],
+        [
+          208.0,
+          381.0
+        ],
+        [
+          208.0,
+          404.0
+        ],
+        [
+          211.0,
+          410.0
+        ],
+        [
+          410.0,
+          410.0
+        ],
+        [
+          455.0,
+          407.0
+        ],
+        [
+          460.0,
+          410.0
+        ],
+        [
+          493.0,
+          410.0
+        ],
+        [
+          496.0,
+          407.0
+        ],
+        [
+          496.0,
+          382.0
+        ],
+        [
+          487.0,
+          380.0
+        ],
+        [
+          483.0,
+          370.0
+        ],
+        [
+          475.0,
+          361.0
+        ],
+        [
+          474.0,
+          258.0
+        ],
+        [
+          475.0,
+          250.0
+        ],
+        [
+          478.0,
+          247.0
+        ],
+        [
+          488.0,
+          247.0
+        ],
+        [
+          496.0,
+          244.0
+        ],
+        [
+          503.0,
+          262.0
+        ],
+        [
+          503.0,
+          235.0
+        ],
+        [
+          497.0,
+          238.0
+        ],
+        [
+          495.0,
+          234.0
+        ],
+        [
+          460.0,
+          232.0
+        ],
+        [
+          286.0,
+          234.0
+        ],
+        [
+          278.0,
+          231.0
+        ],
+        [
+          217.0,
+          231.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 15332 Black 0.97 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          136.0,
+          584.0
+        ],
+        [
+          136.0,
+          663.0
+        ],
+        [
+          281.0,
+          664.0
+        ],
+        [
+          281.0,
+          585.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.97 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          428.0,
+          587.0
+        ],
+        [
+          429.0,
+          663.0
+        ],
+        [
+          503.0,
+          664.0
+        ],
+        [
+          550.0,
+          662.0
+        ],
+        [
+          570.0,
+          664.0
+        ],
+        [
+          570.0,
+          582.0
+        ],
+        [
+          497.0,
+          582.0
+        ],
+        [
+          495.0,
+          585.0
+        ],
+        [
+          434.0,
+          585.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "23_3062b_Reddish_Brown",
+      "score": null,
+      "points": [
+        [
+          867.0,
+          234.0
+        ],
+        [
+          867.0,
+          299.0
+        ],
+        [
+          870.0,
+          302.0
+        ],
+        [
+          870.0,
+          315.0
+        ],
+        [
+          923.0,
+          316.0
+        ],
+        [
+          925.0,
+          304.0
+        ],
+        [
+          933.0,
+          293.0
+        ],
+        [
+          933.0,
+          234.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3062b Reddish Brown 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          644.0,
+          495.0
+        ],
+        [
+          634.0,
+          494.0
+        ],
+        [
+          630.0,
+          490.0
+        ],
+        [
+          630.0,
+          480.0
+        ],
+        [
+          628.0,
+          478.0
+        ],
+        [
+          586.0,
+          478.0
+        ],
+        [
+          583.0,
+          482.0
+        ],
+        [
+          584.0,
+          491.0
+        ],
+        [
+          580.0,
+          495.0
+        ],
+        [
+          501.0,
+          496.0
+        ],
+        [
+          501.0,
+          582.0
+        ],
+        [
+          516.0,
+          580.0
+        ],
+        [
+          543.0,
+          582.0
+        ],
+        [
+          636.0,
+          582.0
+        ],
+        [
+          644.0,
+          580.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "13_15332_Black",
+      "score": null,
+      "points": [
+        [
+          209.0,
+          412.0
+        ],
+        [
+          211.0,
+          421.0
+        ],
+        [
+          228.0,
+          424.0
+        ],
+        [
+          232.0,
+          429.0
+        ],
+        [
+          229.0,
+          456.0
+        ],
+        [
+          227.0,
+          459.0
+        ],
+        [
+          220.0,
+          458.0
+        ],
+        [
+          216.0,
+          471.0
+        ],
+        [
+          220.0,
+          485.0
+        ],
+        [
+          227.0,
+          482.0
+        ],
+        [
+          230.0,
+          488.0
+        ],
+        [
+          230.0,
+          535.0
+        ],
+        [
+          224.0,
+          540.0
+        ],
+        [
+          217.0,
+          540.0
+        ],
+        [
+          216.0,
+          549.0
+        ],
+        [
+          209.0,
+          552.0
+        ],
+        [
+          208.0,
+          582.0
+        ],
+        [
+          220.0,
+          584.0
+        ],
+        [
+          381.0,
+          583.0
+        ],
+        [
+          431.0,
+          585.0
+        ],
+        [
+          492.0,
+          584.0
+        ],
+        [
+          496.0,
+          581.0
+        ],
+        [
+          495.0,
+          556.0
+        ],
+        [
+          485.0,
+          552.0
+        ],
+        [
+          482.0,
+          541.0
+        ],
+        [
+          475.0,
+          534.0
+        ],
+        [
+          474.0,
+          503.0
+        ],
+        [
+          475.0,
+          427.0
+        ],
+        [
+          478.0,
+          423.0
+        ],
+        [
+          495.0,
+          421.0
+        ],
+        [
+          496.0,
+          409.0
+        ],
+        [
+          214.0,
+          409.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 15332 Black 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          207.0,
+          58.0
+        ],
+        [
+          207.0,
+          144.0
+        ],
+        [
+          349.0,
+          145.0
+        ],
+        [
+          352.0,
+          143.0
+        ],
+        [
+          351.0,
+          57.0
+        ],
+        [
+          340.0,
+          53.0
+        ],
+        [
+          339.0,
+          42.0
+        ],
+        [
+          295.0,
+          42.0
+        ],
+        [
+          292.0,
+          53.0
+        ],
+        [
+          284.0,
+          56.0
+        ],
+        [
+          268.0,
+          55.0
+        ],
+        [
+          266.0,
+          53.0
+        ],
+        [
+          266.0,
+          42.0
+        ],
+        [
+          223.0,
+          42.0
+        ],
+        [
+          220.0,
+          53.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.96 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          718.0,
+          582.0
+        ],
+        [
+          718.0,
+          662.0
+        ],
+        [
+          730.0,
+          667.0
+        ],
+        [
+          785.0,
+          667.0
+        ],
+        [
+          795.0,
+          663.0
+        ],
+        [
+          859.0,
+          665.0
+        ],
+        [
+          859.0,
+          580.0
+        ],
+        [
+          744.0,
+          580.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.94 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          135.0,
+          147.0
+        ],
+        [
+          135.0,
+          231.0
+        ],
+        [
+          245.0,
+          231.0
+        ],
+        [
+          248.0,
+          229.0
+        ],
+        [
+          279.0,
+          229.0
+        ],
+        [
+          279.0,
+          147.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.92 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          67.0,
+          666.0
+        ],
+        [
+          67.0,
+          726.0
+        ],
+        [
+          208.0,
+          726.0
+        ],
+        [
+          208.0,
+          665.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          62.0,
+          145.0
+        ],
+        [
+          62.0,
+          230.0
+        ],
+        [
+          64.0,
+          232.0
+        ],
+        [
+          132.0,
+          231.0
+        ],
+        [
+          134.0,
+          148.0
+        ],
+        [
+          130.0,
+          145.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "07_3040b_Tan",
+      "score": null,
+      "points": [
+        [
+          790.0,
+          57.0
+        ],
+        [
+          790.0,
+          143.0
+        ],
+        [
+          797.0,
+          145.0
+        ],
+        [
+          819.0,
+          144.0
+        ],
+        [
+          824.0,
+          146.0
+        ],
+        [
+          933.0,
+          146.0
+        ],
+        [
+          934.0,
+          128.0
+        ],
+        [
+          860.0,
+          57.0
+        ],
+        [
+          851.0,
+          55.0
+        ],
+        [
+          848.0,
+          52.0
+        ],
+        [
+          847.0,
+          41.0
+        ],
+        [
+          806.0,
+          41.0
+        ],
+        [
+          803.0,
+          43.0
+        ],
+        [
+          801.0,
+          53.0
+        ],
+        [
+          798.0,
+          56.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3040b Tan 0.91 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "07_3040b_Tan",
+      "score": null,
+      "points": [
+        [
+          207.0,
+          59.0
+        ],
+        [
+          193.0,
+          52.0
+        ],
+        [
+          192.0,
+          42.0
+        ],
+        [
+          189.0,
+          40.0
+        ],
+        [
+          152.0,
+          41.0
+        ],
+        [
+          151.0,
+          53.0
+        ],
+        [
+          148.0,
+          56.0
+        ],
+        [
+          132.0,
+          60.0
+        ],
+        [
+          63.0,
+          128.0
+        ],
+        [
+          63.0,
+          141.0
+        ],
+        [
+          66.0,
+          143.0
+        ],
+        [
+          100.0,
+          145.0
+        ],
+        [
+          202.0,
+          144.0
+        ],
+        [
+          205.0,
+          140.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3040b Tan 0.89 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          355.0,
+          145.0
+        ],
+        [
+          282.0,
+          145.0
+        ],
+        [
+          282.0,
+          232.0
+        ],
+        [
+          351.0,
+          232.0
+        ],
+        [
+          355.0,
+          229.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.88 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "08_13965_Tan",
+      "score": null,
+      "points": [
+        [
+          716.0,
+          235.0
+        ],
+        [
+          716.0,
+          260.0
+        ],
+        [
+          720.0,
+          256.0
+        ],
+        [
+          724.0,
+          264.0
+        ],
+        [
+          767.0,
+          288.0
+        ],
+        [
+          787.0,
+          304.0
+        ],
+        [
+          819.0,
+          339.0
+        ],
+        [
+          834.0,
+          363.0
+        ],
+        [
+          852.0,
+          410.0
+        ],
+        [
+          856.0,
+          428.0
+        ],
+        [
+          863.0,
+          492.0
+        ],
+        [
+          868.0,
+          494.0
+        ],
+        [
+          892.0,
+          494.0
+        ],
+        [
+          895.0,
+          502.0
+        ],
+        [
+          932.0,
+          502.0
+        ],
+        [
+          931.0,
+          492.0
+        ],
+        [
+          920.0,
+          495.0
+        ],
+        [
+          893.0,
+          494.0
+        ],
+        [
+          892.0,
+          492.0
+        ],
+        [
+          908.0,
+          486.0
+        ],
+        [
+          931.0,
+          489.0
+        ],
+        [
+          933.0,
+          484.0
+        ],
+        [
+          933.0,
+          320.0
+        ],
+        [
+          925.0,
+          317.0
+        ],
+        [
+          918.0,
+          319.0
+        ],
+        [
+          895.0,
+          319.0
+        ],
+        [
+          875.0,
+          317.0
+        ],
+        [
+          870.0,
+          314.0
+        ],
+        [
+          870.0,
+          303.0
+        ],
+        [
+          862.0,
+          293.0
+        ],
+        [
+          865.0,
+          276.0
+        ],
+        [
+          865.0,
+          253.0
+        ],
+        [
+          863.0,
+          237.0
+        ],
+        [
+          859.0,
+          233.0
+        ],
+        [
+          824.0,
+          234.0
+        ],
+        [
+          776.0,
+          231.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 13965 Tan 0.84 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          66.0,
+          581.0
+        ],
+        [
+          66.0,
+          664.0
+        ],
+        [
+          134.0,
+          664.0
+        ],
+        [
+          134.0,
+          582.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.84 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "08_13965_Tan",
+      "score": null,
+      "points": [
+        [
+          722.0,
+          234.0
+        ],
+        [
+          675.0,
+          235.0
+        ],
+        [
+          650.0,
+          232.0
+        ],
+        [
+          639.0,
+          234.0
+        ],
+        [
+          573.0,
+          234.0
+        ],
+        [
+          573.0,
+          319.0
+        ],
+        [
+          505.0,
+          320.0
+        ],
+        [
+          501.0,
+          323.0
+        ],
+        [
+          498.0,
+          423.0
+        ],
+        [
+          501.0,
+          452.0
+        ],
+        [
+          500.0,
+          489.0
+        ],
+        [
+          503.0,
+          494.0
+        ],
+        [
+          570.0,
+          495.0
+        ],
+        [
+          580.0,
+          492.0
+        ],
+        [
+          580.0,
+          484.0
+        ],
+        [
+          572.0,
+          481.0
+        ],
+        [
+          570.0,
+          478.0
+        ],
+        [
+          570.0,
+          449.0
+        ],
+        [
+          578.0,
+          415.0
+        ],
+        [
+          590.0,
+          390.0
+        ],
+        [
+          596.0,
+          368.0
+        ],
+        [
+          621.0,
+          332.0
+        ],
+        [
+          660.0,
+          294.0
+        ],
+        [
+          691.0,
+          273.0
+        ],
+        [
+          710.0,
+          264.0
+        ],
+        [
+          716.0,
+          256.0
+        ],
+        [
+          722.0,
+          263.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 13965 Tan 0.77 [namer] | cut in review",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          134.0,
+          234.0
+        ],
+        [
+          134.0,
+          319.0
+        ],
+        [
+          144.0,
+          323.0
+        ],
+        [
+          139.0,
+          329.0
+        ],
+        [
+          134.0,
+          327.0
+        ],
+        [
+          134.0,
+          329.0
+        ],
+        [
+          208.0,
+          329.0
+        ],
+        [
+          209.0,
+          244.0
+        ],
+        [
+          207.0,
+          237.0
+        ],
+        [
+          204.0,
+          234.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.77 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          647.0,
+          494.0
+        ],
+        [
+          648.0,
+          582.0
+        ],
+        [
+          776.0,
+          580.0
+        ],
+        [
+          788.0,
+          577.0
+        ],
+        [
+          788.0,
+          492.0
+        ],
+        [
+          779.0,
+          490.0
+        ],
+        [
+          775.0,
+          486.0
+        ],
+        [
+          774.0,
+          481.0
+        ],
+        [
+          730.0,
+          481.0
+        ],
+        [
+          727.0,
+          488.0
+        ],
+        [
+          716.0,
+          492.0
+        ],
+        [
+          705.0,
+          490.0
+        ],
+        [
+          700.0,
+          481.0
+        ],
+        [
+          659.0,
+          481.0
+        ],
+        [
+          658.0,
+          488.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.73 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          798.0,
+          146.0
+        ],
+        [
+          798.0,
+          232.0
+        ],
+        [
+          928.0,
+          232.0
+        ],
+        [
+          928.0,
+          146.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.64 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "04_3010_Tan",
+      "score": null,
+      "points": [
+        [
+          355.0,
+          146.0
+        ],
+        [
+          355.0,
+          231.0
+        ],
+        [
+          638.0,
+          233.0
+        ],
+        [
+          648.0,
+          230.0
+        ],
+        [
+          653.0,
+          232.0
+        ],
+        [
+          653.0,
+          145.0
+        ],
+        [
+          642.0,
+          147.0
+        ],
+        [
+          641.0,
+          145.0
+        ],
+        [
+          634.0,
+          144.0
+        ],
+        [
+          631.0,
+          140.0
+        ],
+        [
+          632.0,
+          131.0
+        ],
+        [
+          628.0,
+          127.0
+        ],
+        [
+          588.0,
+          128.0
+        ],
+        [
+          582.0,
+          141.0
+        ],
+        [
+          571.0,
+          142.0
+        ],
+        [
+          565.0,
+          148.0
+        ],
+        [
+          510.0,
+          144.0
+        ],
+        [
+          498.0,
+          146.0
+        ],
+        [
+          429.0,
+          146.0
+        ],
+        [
+          415.0,
+          143.0
+        ],
+        [
+          409.0,
+          128.0
+        ],
+        [
+          380.0,
+          127.0
+        ],
+        [
+          369.0,
+          129.0
+        ],
+        [
+          367.0,
+          141.0
+        ],
+        [
+          362.0,
+          145.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3010 Tan 0.61 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          644.0,
+          58.0
+        ],
+        [
+          644.0,
+          144.0
+        ],
+        [
+          756.0,
+          145.0
+        ],
+        [
+          786.0,
+          144.0
+        ],
+        [
+          791.0,
+          140.0
+        ],
+        [
+          789.0,
+          122.0
+        ],
+        [
+          790.0,
+          58.0
+        ],
+        [
+          775.0,
+          53.0
+        ],
+        [
+          775.0,
+          41.0
+        ],
+        [
+          731.0,
+          41.0
+        ],
+        [
+          729.0,
+          53.0
+        ],
+        [
+          719.0,
+          56.0
+        ],
+        [
+          706.0,
+          54.0
+        ],
+        [
+          703.0,
+          50.0
+        ],
+        [
+          702.0,
+          41.0
+        ],
+        [
+          660.0,
+          41.0
+        ],
+        [
+          660.0,
+          53.0
+        ],
+        [
+          657.0,
+          56.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.61 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          66.0,
+          497.0
+        ],
+        [
+          66.0,
+          584.0
+        ],
+        [
+          73.0,
+          581.0
+        ],
+        [
+          126.0,
+          583.0
+        ],
+        [
+          206.0,
+          581.0
+        ],
+        [
+          206.0,
+          497.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.57 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          859.0,
+          582.0
+        ],
+        [
+          859.0,
+          664.0
+        ],
+        [
+          863.0,
+          666.0
+        ],
+        [
+          931.0,
+          666.0
+        ],
+        [
+          933.0,
+          659.0
+        ],
+        [
+          933.0,
+          582.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3005 Tan 0.56 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "20_98283_Sand_Green",
+      "score": null,
+      "points": [
+        [
+          788.0,
+          666.0
+        ],
+        [
+          788.0,
+          732.0
+        ],
+        [
+          855.0,
+          732.0
+        ],
+        [
+          861.0,
+          728.0
+        ],
+        [
+          866.0,
+          732.0
+        ],
+        [
+          902.0,
+          732.0
+        ],
+        [
+          896.0,
+          731.0
+        ],
+        [
+          897.0,
+          727.0
+        ],
+        [
+          915.0,
+          730.0
+        ],
+        [
+          927.0,
+          729.0
+        ],
+        [
+          928.0,
+          732.0
+        ],
+        [
+          932.0,
+          732.0
+        ],
+        [
+          932.0,
+          666.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 98283 Sand Green 0.52 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          646.0,
+          667.0
+        ],
+        [
+          646.0,
+          750.0
+        ],
+        [
+          648.0,
+          752.0
+        ],
+        [
+          785.0,
+          752.0
+        ],
+        [
+          787.0,
+          666.0
+        ],
+        [
+          730.0,
+          668.0
+        ],
+        [
+          718.0,
+          664.0
+        ],
+        [
+          716.0,
+          659.0
+        ],
+        [
+          707.0,
+          659.0
+        ],
+        [
+          712.0,
+          663.0
+        ],
+        [
+          706.0,
+          666.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.41 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "04_3010_Tan",
+      "score": null,
+      "points": [
+        [
+          212.0,
+          664.0
+        ],
+        [
+          212.0,
+          752.0
+        ],
+        [
+          496.0,
+          753.0
+        ],
+        [
+          496.0,
+          666.0
+        ],
+        [
+          333.0,
+          667.0
+        ],
+        [
+          298.0,
+          665.0
+        ],
+        [
+          285.0,
+          667.0
+        ],
+        [
+          281.0,
+          664.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3010 Tan 0.39 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          427.0,
+          58.0
+        ],
+        [
+          427.0,
+          146.0
+        ],
+        [
+          569.0,
+          145.0
+        ],
+        [
+          569.0,
+          62.0
+        ],
+        [
+          565.0,
+          55.0
+        ],
+        [
+          557.0,
+          51.0
+        ],
+        [
+          557.0,
+          42.0
+        ],
+        [
+          512.0,
+          42.0
+        ],
+        [
+          510.0,
+          52.0
+        ],
+        [
+          502.0,
+          56.0
+        ],
+        [
+          487.0,
+          54.0
+        ],
+        [
+          484.0,
+          50.0
+        ],
+        [
+          484.0,
+          42.0
+        ],
+        [
+          442.0,
+          42.0
+        ],
+        [
+          440.0,
+          53.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 87552 Tan 0.37 [namer] | renamed in review",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          577.0,
+          583.0
+        ],
+        [
+          578.0,
+          666.0
+        ],
+        [
+          651.0,
+          665.0
+        ],
+        [
+          710.0,
+          667.0
+        ],
+        [
+          710.0,
+          581.0
+        ],
+        [
+          653.0,
+          582.0
+        ],
+        [
+          646.0,
+          581.0
+        ],
+        [
+          642.0,
+          577.0
+        ],
+        [
+          634.0,
+          582.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.34 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          64.0,
+          324.0
+        ],
+        [
+          64.0,
+          408.0
+        ],
+        [
+          205.0,
+          408.0
+        ],
+        [
+          208.0,
+          378.0
+        ],
+        [
+          208.0,
+          313.0
+        ],
+        [
+          193.0,
+          313.0
+        ],
+        [
+          200.0,
+          319.0
+        ],
+        [
+          193.0,
+          327.0
+        ],
+        [
+          190.0,
+          323.0
+        ],
+        [
+          185.0,
+          325.0
+        ],
+        [
+          174.0,
+          321.0
+        ],
+        [
+          145.0,
+          321.0
+        ],
+        [
+          134.0,
+          317.0
+        ],
+        [
+          135.0,
+          314.0
+        ],
+        [
+          144.0,
+          313.0
+        ],
+        [
+          129.0,
+          313.0
+        ],
+        [
+          125.0,
+          320.0
+        ],
+        [
+          107.0,
+          322.0
+        ],
+        [
+          86.0,
+          322.0
+        ],
+        [
+          71.0,
+          318.0
+        ]
+      ],
+      "group_id": null,
+      "description": "guess 3004 Tan 0.25 [namer]",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "03_3004_Tan",
+      "score": null,
+      "points": [
+        [
+          283.0,
+          586.0
+        ],
+        [
+          426.0,
+          586.0
+        ],
+        [
+          426.0,
+          666.0
+        ],
+        [
+          283.0,
+          666.0
+        ]
+      ],
+      "group_id": null,
+      "description": "added in review",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "02_3005_Tan",
+      "score": null,
+      "points": [
+        [
+          500.0,
+          234.0
+        ],
+        [
+          572.0,
+          234.0
+        ],
+        [
+          572.0,
+          319.0
+        ],
+        [
+          500.0,
+          319.0
+        ]
+      ],
+      "group_id": null,
+      "description": "added in review",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "../towers/booklet_p07.png",
+  "imageData": null,
+  "imageHeight": 885,
+  "imageWidth": 1000
+}

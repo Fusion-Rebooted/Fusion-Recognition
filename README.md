@@ -6,6 +6,7 @@ Recognise every LEGO piece in a photo of a tower built from LEGO set **21205 (Fu
 |---|---|---|
 | Name a brick photographed **alone on a table** | ✅ works | 98–99% shape + colour |
 | Add a **new piece** without retraining | ✅ works | ~20 photos; shapes never trained on: 81% |
+| Name **loose pieces** spread on a table (several per photo) | 🟡 partly | all 16 found, ~10 of 16 named right (`loose`) |
 | Name every brick in a **real tower photo** | ❌ open problem | bricks are found, naming is unreliable ([why](docs/explanation/why-towers-fail.md)) |
 
 ## Try it (5 lines)
@@ -77,6 +78,7 @@ The experiments. Each one opens with *what it does / needs / writes*, explains e
 | 9 | `towers` | Random 3D towers with exact labels, `.ldr` export |
 | 10 | `tower_seg` | Brick segmenter trained on 3D towers |
 | 11 | `pipeline` | Classic image processing: tower mask → one region per brick |
+| 12 | `loose` | Several loose pieces in one photo: found and named? |
 
 ## Repo map
 

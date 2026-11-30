@@ -1,0 +1,15 @@
+# 1778: the cutter merged the row of logs into 2 blobs (26 left, 25 right) and missed the middle ones. 12 logs, 38 px each, x 247..705.
+26 = delete
+25 = delete
+add 247,232,285,276 = unknown
+add 285,232,324,276 = unknown
+add 324,225,362,276 = unknown
+add 362,232,400,276 = unknown
+add 400,232,439,276 = unknown
+add 439,225,477,276 = unknown
+add 477,225,515,276 = unknown
+add 515,232,554,276 = unknown
+add 554,232,592,276 = unknown
+add 592,232,630,276 = unknown
+add 630,225,668,276 = unknown
+add 668,232,706,276 = unknown

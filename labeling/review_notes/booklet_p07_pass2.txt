@@ -1,0 +1,1 @@
+33 = 3004 Tan ; above 147     # was 87552; also trimmed: the old outline ran 20 px below the brick into the next one

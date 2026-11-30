@@ -1,0 +1,3 @@
+# p07: two bricks the pipeline did not cut
+add 283,586,426,666 = 3004 Tan          # between 7 and 8, same as 34
+add 500,234,572,319 = 3005 Tan ; cut 22 # block on the left half-arch (22), same as 23

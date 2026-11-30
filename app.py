@@ -1,6 +1,6 @@
 # Add new pieces to the lookup gallery from your own photos. Brickognize names the part, you confirm, the app stores it.
 # Run from the repo root: .venv/bin/python app.py  -> opens http://127.0.0.1:7860
-import csv, io, os, shutil
+import csv, io, os, re, shutil
 from collections import Counter
 import cv2, gradio as gr, numpy as np, requests
 import lego_lookup as L
@@ -59,7 +59,7 @@ def identify(files):
 def add(paths, shape, color_id, color_name):
     shape, color_id, color_name = shape.strip(), color_id.strip(), color_name.strip()
     if not paths: return 'Identify first.'
-    if not shape or not color_id.isdigit(): return 'Need a part number and a numeric LEGO color ID.'
+    if not re.fullmatch(r'[0-9A-Za-z]+', shape) or not color_id.isdigit(): return 'Need a part number (letters and digits only) and a numeric LEGO color ID.'
     known = {c['lego_id'] for c in colors()}
     if color_id not in known:
         if not color_name: return f'Color {color_id} is new: give it a name too.'
@@ -69,7 +69,7 @@ def add(paths, shape, color_id, color_name):
     kept = []
     for p in paths:
         dst = os.path.join(keep, os.path.basename(p)); shutil.copy(p, dst); kept.append(dst)
-    n = L.add_photos(kept, shape, color_id, model)
+    n = L.add_photos(kept, shape, color_id, model, detector=det)
     return f'Added {n} photos as `{shape}` / color `{color_id}`. Saved in `{keep}/`. Commit `data/gallery.npz` to share.'
 
 with gr.Blocks(title='LEGO piece adder') as app:

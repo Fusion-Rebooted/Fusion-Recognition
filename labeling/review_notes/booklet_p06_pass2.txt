@@ -1,0 +1,3 @@
+# p06 pass 2 (numbers of the file after pass 1): the 2449 is the whole slanted trapezoid, not just the strip the three labels covered
+51 = delete
+add 782,347 902,347 850,562 782,566 = 2449 Light Bluish Gray

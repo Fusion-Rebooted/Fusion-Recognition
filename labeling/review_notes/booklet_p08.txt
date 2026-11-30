@@ -1,0 +1,9 @@
+# p08, from the user's review
+62 = delete                    # double of 40 (3010)
+59 = delete                    # 59, 61 and 39 are one brick, 3004 (39 is the whole brick)
+61 = delete
+44 = delete                    # a 2-wide polygon that is exactly 54 + 46 (two 3062b)
+57 = delete                    # overlaps 50 by half and 51 by 100%: 49 + 50 + 51 already fill the row
+55 = delete                    # 55, 60, 47: one 30136 (60 is the whole 2-wide brick)
+47 = delete
+60 = 30136 Reddish Brown

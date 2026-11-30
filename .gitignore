@@ -22,6 +22,12 @@ labeling/review/images/
 labeling/labels_backup_before_rotfix/
 labeling/x-anylabeling-exif-backup/
 real/
+yolo*/
+booklet/
+balanced/digital*
+balanced/real*
+balanced/synth*
+real*/
 
 # trained weights (too big for git; share via GitHub Releases)
 models/*
@@ -33,6 +39,9 @@ runs/
 photos/
 ldraw/
 renders/
+
+# full-size notebook backup from before the split (55 MB)
+notebooks/cutter_v2_full_backup.ipynb
 
 # graphify knowledge graph
 graphify-out/

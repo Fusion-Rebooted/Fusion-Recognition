@@ -12,7 +12,9 @@ MEAN, STD = torch.tensor([0.485, 0.456, 0.406]).view(3, 1, 1), torch.tensor([0.2
 def load_embedder(path=EMBED_PT):
     m = torchvision.models.resnet18(weights=None if os.path.exists(path) else 'DEFAULT')
     m.fc = torch.nn.Identity()
-    if os.path.exists(path): m.load_state_dict(torch.load(path, map_location='cpu'), strict=False)
+    if os.path.exists(path):
+        r = m.load_state_dict(torch.load(path, map_location='cpu'), strict=False)   # strict=False only for the dropped fc layer (unexpected keys); anything missing is a wrong file
+        assert not r.missing_keys, f'{path} does not match resnet18, missing {r.missing_keys[:3]}'
     return m.to(DEV).eval()
 
 def gray3(rgb):   # color-blind input: the shape fingerprint must not see color
@@ -64,7 +66,7 @@ def load_gallery(path=GALLERY):
     g = np.load(path); return {k: g[k] for k in g.files}
 
 def save_gallery(g, path=GALLERY):
-    np.savez_compressed(path, **g)
+    tmp = path + '.tmp.npz'; np.savez_compressed(tmp, **g); os.replace(tmp, path)   # a crash mid-write must not leave a half file
 
 def add_entries(g, vecs, labs, shape, color, srcs):
     n = len(vecs)
@@ -72,14 +74,14 @@ def add_entries(g, vecs, labs, shape, color, srcs):
                 shape=np.concatenate([g['shape'], [shape] * n]), color=np.concatenate([g['color'], [str(color)] * n]),
                 src=np.concatenate([g['src'], srcs]))
 
-def add_photos(paths, shape='', color='', model=None, path=GALLERY):
+def add_photos(paths, shape='', color='', model=None, path=GALLERY, detector=None):
     """THE way to teach a new piece or color: ~20 single-brick photos -> gallery entries. Returns how many were added.
     Give only `shape` (color unknown/irrelevant, e.g. renders) or only `color` (any shape, e.g. a new color):
     an entry with an empty label is skipped by that vote in recognize()."""
     assert shape or color, 'give a shape, a color, or both'
     shape, color = str(shape), str(color)
     model = model or load_embedder()
-    found = crops_from_photos(paths)
+    found = crops_from_photos(paths, detector)
     assert found, 'no brick found in any photo'
     g = load_gallery(path)
     keep = ~((g['shape'] == shape) & (g['color'] == str(color)) & np.isin(g['src'], [p for p, _ in found]))   # re-adding a photo replaces it
@@ -108,6 +110,7 @@ def recognize(g, vecs, labs, k=5, shape_min_sim=None, color_max_dist=None, close
         di = dl[i]
         if closed_set and len(nn): di = np.where(np.isin(g['color'], g['color'][g['shape'] == shape]), di, np.inf)   # only colors seen with this shape
         nc = np.argsort(di)[:k]; nc = nc[np.isfinite(di[nc])]
-        color, d = ('unknown', float('inf')) if not len(nc) else (max(set(g['color'][nc]), key=list(g['color'][nc]).count), float(dl[i][nc[0]]))
+        cn = g['color'][nc]   # most votes wins; a tie goes to the colour whose entries are closer (set order is random per process, so never rely on it)
+        color, d = ('unknown', float('inf')) if not len(nc) else (max(sorted(set(cn)), key=lambda t: ((cn == t).sum(), (1 / (1 + dl[i][nc][cn == t])).sum())), float(dl[i][nc[0]]))
         out.append((shape if s >= smin else 'unknown', s, color if d <= cmax else 'unknown', d))
     return out

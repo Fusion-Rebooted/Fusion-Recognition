@@ -18,6 +18,7 @@ src = {}
 for f in glob.glob('photos_from_phone/*/IMG_*.JPG') + glob.glob('The Lego Dataset/**/IMG_*.JPG', recursive=True):
     src[os.path.basename(f)] = f
 
+assert src, 'no source photos found (photos_from_phone/, The Lego Dataset/): refusing to overwrite data/labels.csv with an empty file'
 rows, unlabeled = [], []
 for name, f in sorted(src.items()):
     n = int(name[4:8])
