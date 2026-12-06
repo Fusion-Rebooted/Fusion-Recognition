@@ -4,1076 +4,1698 @@
   "checked": false,
   "shapes": [
     {
-      "review_status": "pending",
+      "review_status": "reviewed",
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
       "points": [
         [
-          235.0,
-          174.0
+          556.5,
+          241.5
         ],
         [
-          324.0,
-          174.0
+          555.0,
+          273.5
         ],
         [
-          324.0,
+          559.0,
+          276.5
+        ],
+        [
+          569.5,
+          278.0
+        ],
+        [
+          587.0,
+          276.0
+        ],
+        [
+          591.0,
+          273.5
+        ],
+        [
+          591.5,
+          269.0
+        ],
+        [
+          592.5,
+          274.0
+        ],
+        [
+          597.0,
+          276.5
+        ],
+        [
+          621.5,
+          277.0
+        ],
+        [
+          628.0,
+          274.0
+        ],
+        [
+          629.5,
+          267.5
+        ],
+        [
+          630.0,
+          274.0
+        ],
+        [
+          638.5,
+          277.5
+        ],
+        [
+          660.0,
+          277.5
+        ],
+        [
+          667.0,
+          274.0
+        ],
+        [
+          680.0,
+          278.5
+        ],
+        [
+          702.0,
+          277.0
+        ],
+        [
+          710.5,
+          241.5
+        ],
+        [
+          634.5,
+          240.5
+        ],
+        [
+          631.5,
+          223.0
+        ],
+        [
+          622.0,
+          217.0
+        ],
+        [
+          609.5,
+          216.0
+        ],
+        [
+          597.5,
+          223.0
+        ],
+        [
+          595.0,
+          240.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          402.0,
           239.0
         ],
         [
-          235.0,
-          239.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: brickA",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          356.0,
-          175.0
+          405.0,
+          270.0
         ],
         [
-          440.0,
-          175.0
+          407.5,
+          274.0
         ],
         [
-          440.0,
-          240.0
+          413.0,
+          276.5
         ],
         [
-          356.0,
-          240.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: brickB",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          519.0,
-          177.5
-        ],
-        [
-          604.0,
-          177.5
-        ],
-        [
-          604.0,
-          242.5
-        ],
-        [
-          519.0,
-          242.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: brickC",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          637.5,
-          177.5
-        ],
-        [
-          715.0,
-          177.5
-        ],
-        [
-          715.0,
-          242.5
-        ],
-        [
-          637.5,
-          242.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: brickD",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          257.5,
+          436.5,
           276.0
         ],
         [
-          336.0,
+          441.5,
+          273.5
+        ],
+        [
+          442.0,
+          268.5
+        ],
+        [
+          444.5,
+          274.5
+        ],
+        [
+          451.0,
+          277.0
+        ],
+        [
+          476.5,
           276.0
         ],
         [
-          336.0,
-          312.5
+          479.5,
+          271.0
         ],
         [
-          257.5,
-          312.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: greenL",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          480.0,
+          482.5,
           276.0
+        ],
+        [
+          504.0,
+          278.0
+        ],
+        [
+          515.5,
+          274.0
+        ],
+        [
+          516.5,
+          263.0
+        ],
+        [
+          517.0,
+          270.0
+        ],
+        [
+          522.5,
+          276.5
+        ],
+        [
+          543.5,
+          277.5
+        ],
+        [
+          551.0,
+          276.0
+        ],
+        [
+          554.5,
+          271.5
+        ],
+        [
+          556.5,
+          241.0
         ],
         [
           517.5,
+          241.5
+        ],
+        [
+          517.0,
+          223.0
+        ],
+        [
+          504.0,
+          216.0
+        ],
+        [
+          492.5,
+          216.0
+        ],
+        [
+          483.5,
+          223.5
+        ],
+        [
+          484.0,
+          231.0
+        ],
+        [
+          479.5,
+          235.0
+        ],
+        [
+          478.5,
+          222.5
+        ],
+        [
+          465.5,
+          216.0
+        ],
+        [
+          456.5,
+          215.5
+        ],
+        [
+          440.5,
+          222.5
+        ],
+        [
+          439.5,
+          240.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          402.5,
+          242.0
+        ],
+        [
+          399.5,
+          238.5
+        ],
+        [
+          364.0,
+          238.0
+        ],
+        [
+          363.5,
+          241.0
+        ],
+        [
+          360.0,
+          234.5
+        ],
+        [
+          359.0,
+          221.0
+        ],
+        [
+          347.0,
+          214.0
+        ],
+        [
+          335.0,
+          216.0
+        ],
+        [
+          327.0,
+          221.5
+        ],
+        [
+          323.5,
+          238.5
+        ],
+        [
+          247.0,
+          238.5
+        ],
+        [
+          255.0,
+          273.5
+        ],
+        [
+          265.5,
+          276.5
+        ],
+        [
+          281.0,
           276.0
         ],
         [
-          517.5,
-          312.5
+          291.5,
+          271.0
         ],
         [
-          480.0,
-          312.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: greenM",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          661.0,
-          281.0
-        ],
-        [
-          702.5,
-          281.0
-        ],
-        [
-          702.5,
-          315.0
-        ],
-        [
-          661.0,
-          315.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: greenR",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          336.0,
+          300.0,
           276.0
         ],
         [
-          406.0,
+          316.5,
+          276.5
+        ],
+        [
+          328.5,
+          273.5
+        ],
+        [
+          329.5,
+          267.5
+        ],
+        [
+          332.0,
+          273.0
+        ],
+        [
+          343.0,
+          276.5
+        ],
+        [
+          366.5,
+          273.5
+        ],
+        [
+          368.5,
+          269.5
+        ],
+        [
+          372.0,
+          274.0
+        ],
+        [
+          378.0,
           276.0
         ],
         [
-          406.0,
-          291.5
-        ],
-        [
-          387.5,
-          302.5
-        ],
-        [
-          367.5,
-          320.0
-        ],
-        [
-          354.0,
-          340.0
-        ],
-        [
-          351.0,
-          375.0
-        ],
-        [
-          310.0,
-          375.0
-        ],
-        [
-          302.5,
-          312.5
-        ],
-        [
-          336.0,
-          312.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: archL",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          406.0,
+          395.5,
           276.0
         ],
         [
-          480.0,
-          276.0
-        ],
-        [
-          480.0,
-          315.0
-        ],
-        [
-          500.0,
-          315.0
-        ],
-        [
-          500.0,
-          376.0
-        ],
-        [
-          470.0,
-          376.0
-        ],
-        [
-          470.0,
-          365.0
-        ],
-        [
-          464.0,
-          340.0
-        ],
-        [
-          445.0,
-          315.0
-        ],
-        [
-          425.0,
-          297.5
-        ],
-        [
-          406.0,
-          291.5
+          404.5,
+          272.5
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: archR",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          257.5,
-          312.5
-        ],
-        [
-          302.5,
-          312.5
-        ],
-        [
-          302.5,
-          346.0
-        ],
-        [
-          257.5,
-          346.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: tanL",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          257.5,
-          346.0
-        ],
-        [
-          310.0,
-          346.0
-        ],
-        [
-          310.0,
-          375.0
-        ],
-        [
-          257.5,
-          375.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: tanL2",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
           517.5,
           277.0
         ],
         [
+          515.0,
+          366.5
+        ],
+        [
+          516.5,
+          375.0
+        ],
+        [
+          648.5,
+          375.0
+        ],
+        [
+          664.0,
+          295.5
+        ],
+        [
           665.0,
-          280.0
-        ],
-        [
-          651.0,
-          371.0
-        ],
-        [
-          518.5,
-          362.5
+          278.0
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: window",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
-          656.0,
-          315.0
+          403.5,
+          275.5
         ],
         [
-          702.5,
-          315.0
+          388.0,
+          277.5
         ],
         [
-          702.5,
-          377.5
+          371.5,
+          274.5
         ],
         [
-          656.0,
-          377.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: tanR",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          282.5,
-          376.0
+          353.5,
+          277.0
         ],
         [
-          351.0,
-          376.0
+          335.0,
+          275.0
         ],
         [
-          351.0,
-          400.0
+          330.0,
+          276.5
         ],
         [
-          282.5,
-          400.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: gL",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          482.5,
-          376.0
+          335.5,
+          310.5
         ],
         [
-          547.5,
-          376.0
+          300.5,
+          313.0
         ],
         [
-          547.5,
-          401.0
-        ],
-        [
-          482.5,
-          401.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: gR1",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          614.0,
-          377.5
-        ],
-        [
-          680.0,
-          377.5
-        ],
-        [
-          680.0,
-          402.5
-        ],
-        [
-          614.0,
-          402.5
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: gR2",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          577.5,
-          405.0
-        ],
-        [
-          642.5,
-          405.0
-        ],
-        [
-          642.5,
-          430.0
-        ],
-        [
-          577.5,
-          430.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: gR3",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          547.5,
-          371.0
-        ],
-        [
-          615.0,
+          313.5,
           374.0
         ],
         [
-          615.0,
-          402.5
+          346.0,
+          374.0
+        ],
+        [
+          348.0,
+          361.5
+        ],
+        [
+          346.0,
+          349.5
+        ],
+        [
+          350.5,
+          331.0
+        ],
+        [
+          358.0,
+          319.0
+        ],
+        [
+          373.0,
+          304.0
+        ],
+        [
+          387.0,
+          295.0
+        ],
+        [
+          404.5,
+          288.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          405.5,
+          275.5
+        ],
+        [
+          405.0,
+          286.0
+        ],
+        [
+          407.5,
+          290.5
+        ],
+        [
+          421.0,
+          294.5
+        ],
+        [
+          439.5,
+          304.0
+        ],
+        [
+          455.5,
+          317.0
+        ],
+        [
+          468.5,
+          332.0
+        ],
+        [
+          477.0,
+          347.0
+        ],
+        [
+          483.5,
+          375.0
+        ],
+        [
+          513.5,
+          374.0
+        ],
+        [
+          515.0,
+          314.5
+        ],
+        [
+          480.0,
+          312.5
+        ],
+        [
+          479.0,
+          277.0
+        ],
+        [
+          454.0,
+          278.0
+        ],
+        [
+          440.5,
+          275.5
+        ],
+        [
+          419.0,
+          278.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          241.5,
+          177.5
+        ],
+        [
+          234.0,
+          193.0
+        ],
+        [
+          233.5,
+          200.0
+        ],
+        [
+          243.0,
+          236.0
+        ],
+        [
+          246.5,
+          238.0
+        ],
+        [
+          321.5,
+          237.0
+        ],
+        [
+          326.5,
+          215.5
+        ],
+        [
+          319.5,
+          176.5
+        ],
+        [
+          308.0,
+          177.5
+        ],
+        [
+          309.5,
+          186.5
+        ],
+        [
+          304.5,
+          191.0
+        ],
+        [
+          291.0,
+          191.5
+        ],
+        [
+          286.0,
+          188.5
+        ],
+        [
+          284.5,
+          176.5
+        ],
+        [
+          268.0,
+          177.0
+        ],
+        [
+          269.5,
+          186.5
+        ],
+        [
+          265.0,
+          190.5
+        ],
+        [
+          257.0,
+          192.0
+        ],
+        [
+          250.0,
+          190.5
+        ],
+        [
+          244.0,
+          183.0
+        ],
+        [
+          246.5,
+          177.0
+        ],
+        [
+          250.5,
+          175.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          596.5,
+          178.5
+        ],
+        [
+          578.5,
+          175.5
+        ],
+        [
+          585.5,
+          177.5
+        ],
+        [
+          590.5,
+          183.5
+        ],
+        [
+          590.5,
+          187.0
+        ],
+        [
+          587.0,
+          192.5
+        ],
+        [
+          577.5,
+          193.0
+        ],
+        [
+          570.0,
+          190.0
+        ],
+        [
+          567.0,
+          182.5
+        ],
+        [
+          569.5,
+          177.5
+        ],
+        [
+          551.0,
+          177.5
+        ],
+        [
+          552.0,
+          188.5
         ],
         [
           547.5,
-          401.0
+          192.0
+        ],
+        [
+          538.0,
+          192.5
+        ],
+        [
+          530.5,
+          188.5
+        ],
+        [
+          527.5,
+          177.5
+        ],
+        [
+          519.5,
+          177.5
+        ],
+        [
+          518.0,
+          238.5
+        ],
+        [
+          594.5,
+          240.0
+        ],
+        [
+          600.0,
+          201.0
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: tanUnderWin",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
-          287.5,
+          361.0,
+          177.5
+        ],
+        [
+          355.5,
+          199.0
+        ],
+        [
+          360.5,
+          233.5
+        ],
+        [
+          363.0,
+          237.5
+        ],
+        [
+          439.0,
+          237.0
+        ],
+        [
+          437.0,
+          207.0
+        ],
+        [
+          439.0,
+          177.5
+        ],
+        [
+          431.0,
+          177.5
+        ],
+        [
+          432.0,
+          186.5
+        ],
+        [
+          421.5,
+          192.0
+        ],
+        [
+          412.0,
+          191.0
+        ],
+        [
+          406.0,
+          183.0
+        ],
+        [
+          406.0,
+          176.5
+        ],
+        [
+          387.5,
+          176.0
+        ],
+        [
+          390.5,
+          185.5
+        ],
+        [
+          383.0,
+          191.0
+        ],
+        [
+          372.5,
+          190.0
+        ],
+        [
+          366.5,
+          181.0
+        ],
+        [
+          369.0,
+          175.5
+        ],
+        [
+          380.0,
+          175.0
+        ],
+        [
+          381.0,
+          173.0
+        ],
+        [
+          372.0,
+          173.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          255.5,
+          275.0
+        ],
+        [
+          256.5,
+          287.5
+        ],
+        [
+          264.0,
+          311.5
+        ],
+        [
+          335.0,
+          311.0
+        ],
+        [
+          328.5,
+          275.0
+        ],
+        [
+          313.0,
+          277.0
+        ],
+        [
+          295.5,
+          274.5
+        ],
+        [
+          276.0,
+          277.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          286.5,
+          402.5
+        ],
+        [
+          292.0,
+          425.0
+        ],
+        [
+          295.5,
+          429.5
+        ],
+        [
+          354.5,
+          429.5
+        ],
+        [
+          356.5,
+          427.0
+        ],
+        [
+          357.5,
+          413.5
+        ],
+        [
+          352.0,
+          401.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          352.0,
+          371.0
+        ],
+        [
+          348.0,
+          375.0
+        ],
+        [
+          281.5,
+          375.0
+        ],
+        [
+          286.0,
           400.0
         ],
         [
-          359.0,
+          291.5,
+          402.0
+        ],
+        [
+          349.5,
+          402.0
+        ],
+        [
+          352.0,
           400.0
         ],
         [
-          359.0,
-          427.5
-        ],
-        [
-          287.5,
-          427.5
+          348.0,
+          375.0
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: tanB1",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
-          470.0,
+          614.5,
+          379.5
+        ],
+        [
+          611.0,
+          399.0
+        ],
+        [
+          612.0,
+          404.0
+        ],
+        [
+          673.5,
+          403.5
+        ],
+        [
+          677.5,
+          396.0
+        ],
+        [
+          680.5,
+          380.5
+        ],
+        [
+          679.0,
+          377.0
+        ],
+        [
+          620.5,
+          377.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          482.5,
+          377.0
+        ],
+        [
+          483.0,
+          402.0
+        ],
+        [
+          546.0,
+          402.0
+        ],
+        [
+          547.5,
+          377.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          578.0,
+          405.5
+        ],
+        [
+          577.0,
+          429.5
+        ],
+        [
+          637.5,
+          429.5
+        ],
+        [
+          642.5,
+          409.5
+        ],
+        [
+          641.5,
+          404.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          668.0,
+          276.5
+        ],
+        [
+          661.0,
+          314.0
+        ],
+        [
+          696.0,
+          314.5
+        ],
+        [
+          704.0,
+          278.0
+        ],
+        [
+          679.0,
+          278.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          480.0,
+          275.5
+        ],
+        [
+          479.5,
+          312.5
+        ],
+        [
+          515.0,
+          313.5
+        ],
+        [
+          515.5,
+          276.5
+        ],
+        [
+          497.0,
+          278.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          271.5,
+          345.0
+        ],
+        [
+          279.0,
+          373.5
+        ],
+        [
+          312.0,
+          373.5
+        ],
+        [
+          306.0,
+          345.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          264.5,
+          312.0
+        ],
+        [
+          271.5,
+          344.5
+        ],
+        [
+          306.0,
+          344.5
+        ],
+        [
+          299.0,
+          311.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          655.0,
+          345.0
+        ],
+        [
+          649.0,
+          375.5
+        ],
+        [
+          681.5,
+          376.0
+        ],
+        [
+          689.0,
+          345.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          661.0,
+          314.5
+        ],
+        [
+          655.0,
+          344.5
+        ],
+        [
+          689.5,
+          344.5
+        ],
+        [
+          695.5,
+          315.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          638.0,
+          179.0
+        ],
+        [
+          632.5,
+          215.5
+        ],
+        [
+          637.0,
+          239.5
+        ],
+        [
+          713.5,
+          238.5
+        ],
+        [
+          722.5,
+          199.5
+        ],
+        [
+          720.0,
+          191.5
+        ],
+        [
+          713.5,
+          190.0
+        ],
+        [
+          710.0,
+          178.0
+        ],
+        [
+          714.0,
+          191.5
+        ],
+        [
+          709.0,
+          194.5
+        ],
+        [
+          696.5,
+          194.5
+        ],
+        [
+          688.0,
+          189.5
+        ],
+        [
+          687.5,
+          180.0
+        ],
+        [
+          672.5,
+          179.5
+        ],
+        [
+          674.5,
+          184.5
+        ],
+        [
+          673.5,
+          191.0
+        ],
+        [
+          668.0,
+          194.0
+        ],
+        [
+          658.5,
+          194.5
+        ],
+        [
+          649.0,
+          189.0
+        ],
+        [
+          650.5,
+          186.5
+        ],
+        [
+          648.0,
+          179.5
+        ],
+        [
+          650.0,
+          178.0
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          644.0,
+          404.5
+        ],
+        [
+          639.5,
+          430.5
+        ],
+        [
+          668.0,
+          430.5
+        ],
+        [
+          674.5,
+          404.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          549.0,
+          377.5
+        ],
+        [
+          547.0,
+          403.5
+        ],
+        [
+          610.0,
           402.5
+        ],
+        [
+          612.5,
+          377.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          482.5,
+          403.0
+        ],
+        [
+          482.5,
+          429.0
         ],
         [
           512.5,
-          402.5
+          429.0
         ],
         [
           512.5,
-          427.5
-        ],
-        [
-          470.0,
-          427.5
+          403.5
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: tanB2",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
           514.0,
-          402.5
-        ],
-        [
-          577.5,
-          402.5
-        ],
-        [
-          577.5,
-          430.0
+          405.0
         ],
         [
           514.0,
+          429.5
+        ],
+        [
+          575.0,
+          429.0
+        ],
+        [
+          576.5,
+          404.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          300.0,
+          431.0
+        ],
+        [
+          304.5,
+          446.5
+        ],
+        [
+          329.5,
+          445.5
+        ],
+        [
+          332.0,
+          450.5
+        ],
+        [
+          338.5,
+          453.0
+        ],
+        [
+          352.0,
+          453.0
+        ],
+        [
+          360.5,
+          449.5
+        ],
+        [
+          362.0,
+          435.5
+        ],
+        [
+          356.0,
           430.0
         ]
       ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "hand-drawn by Claude: tanB3",
       "difficult": false,
       "shape_type": "polygon",
       "flags": {},
       "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
+      "kie_linking": [],
       "points": [
         [
-          642.5,
-          402.5
+          483.0,
+          449.0
         ],
         [
-          680.0,
-          402.5
+          492.5,
+          453.5
         ],
         [
-          680.0,
+          506.0,
+          453.0
+        ],
+        [
+          512.0,
+          450.5
+        ],
+        [
+          524.0,
+          454.0
+        ],
+        [
+          542.0,
+          451.0
+        ],
+        [
+          554.0,
+          454.0
+        ],
+        [
+          573.5,
+          451.0
+        ],
+        [
+          582.0,
+          453.5
+        ],
+        [
+          598.5,
+          453.0
+        ],
+        [
+          603.0,
+          449.5
+        ],
+        [
+          605.5,
+          431.0
+        ],
+        [
+          484.0,
+          430.5
+        ]
+      ],
+      "description": "SAM + hand review"
+    },
+    {
+      "review_status": "reviewed",
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "points": [
+        [
+          604.5,
+          451.0
+        ],
+        [
+          613.5,
+          454.0
+        ],
+        [
+          624.5,
+          454.0
+        ],
+        [
+          633.5,
+          451.5
+        ],
+        [
+          636.0,
+          446.5
+        ],
+        [
+          663.0,
+          447.0
+        ],
+        [
+          666.5,
+          432.5
+        ],
+        [
+          607.5,
           430.0
-        ],
-        [
-          642.5,
-          430.0
         ]
       ],
-      "group_id": null,
-      "description": "hand-drawn by Claude: tanB4",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          247.0,
-          232.0
-        ],
-        [
-          285.0,
-          232.0
-        ],
-        [
-          285.0,
-          276.0
-        ],
-        [
-          247.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          285.0,
-          232.0
-        ],
-        [
-          324.0,
-          232.0
-        ],
-        [
-          324.0,
-          276.0
-        ],
-        [
-          285.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          324.0,
-          225.0
-        ],
-        [
-          362.0,
-          225.0
-        ],
-        [
-          362.0,
-          276.0
-        ],
-        [
-          324.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          362.0,
-          232.0
-        ],
-        [
-          400.0,
-          232.0
-        ],
-        [
-          400.0,
-          276.0
-        ],
-        [
-          362.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          400.0,
-          232.0
-        ],
-        [
-          439.0,
-          232.0
-        ],
-        [
-          439.0,
-          276.0
-        ],
-        [
-          400.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          439.0,
-          225.0
-        ],
-        [
-          477.0,
-          225.0
-        ],
-        [
-          477.0,
-          276.0
-        ],
-        [
-          439.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          477.0,
-          225.0
-        ],
-        [
-          515.0,
-          225.0
-        ],
-        [
-          515.0,
-          276.0
-        ],
-        [
-          477.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          515.0,
-          232.0
-        ],
-        [
-          554.0,
-          232.0
-        ],
-        [
-          554.0,
-          276.0
-        ],
-        [
-          515.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          554.0,
-          232.0
-        ],
-        [
-          592.0,
-          232.0
-        ],
-        [
-          592.0,
-          276.0
-        ],
-        [
-          554.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          592.0,
-          232.0
-        ],
-        [
-          630.0,
-          232.0
-        ],
-        [
-          630.0,
-          276.0
-        ],
-        [
-          592.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          630.0,
-          225.0
-        ],
-        [
-          668.0,
-          225.0
-        ],
-        [
-          668.0,
-          276.0
-        ],
-        [
-          630.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
-    },
-    {
-      "review_status": "pending",
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          668.0,
-          232.0
-        ],
-        [
-          706.0,
-          232.0
-        ],
-        [
-          706.0,
-          276.0
-        ],
-        [
-          668.0,
-          276.0
-        ]
-      ],
-      "group_id": null,
-      "description": "hand-drawn: log",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {},
-      "attributes": {},
-      "kie_linking": []
+      "description": "SAM + hand review"
     }
   ],
   "imagePath": "../towers/test__p10_br__IMG_1778.png",

@@ -14,10 +14,15 @@ class Scenes:
         assert mode in ('part', 'element'), mode
         ld = {r['bricklink_name']: int(r['ldraw_code']) for r in csv.DictReader(open('data/lego_colors.csv', encoding='utf-8'))}
         self.merge_window = False   # True: a window frame (60594) and the panes (60607) touching it become ONE labelled block (the cutter notebooks)
+        self.merge_runs = False   # True: touching plain bricks of one colour in one row (same base and height) become ONE labelled run, like the hand labels of the grey towers
+        self.plate_p = 0.5        # chance that the tower stands on the 6x12 base plate (the bottom row then sits on it)
+        self.fallbacks, self.last_error = 0, None   # plate scenes that failed and were drawn as a plain wall instead; print these after a build (the real plate share is plate_p minus these, when this is not 0)
         self.mode, self.parts, elems, self.mono = mode, [], [], 0.0  # mono: chance of a one-colour tower (see ldraw_render.make_tower)
+        self.skipped = []   # (part, colour, why) of every element row left out; printed below, because a typo in a colour name would silently drop a class
         for r in csv.DictReader(open('data/element_map.csv', encoding='utf-8')):
             try: R.flatten(r['part_num'] + '.dat'); self.parts.append((r['part_num'], ld[r['color']])); elems.append((r['part_num'], r['color']))   # 6178pr0002 is not in LDraw
-            except (FileNotFoundError, KeyError): pass
+            except (FileNotFoundError, KeyError) as e: self.skipped.append((r['part_num'], r['color'], type(e).__name__))
+        if self.skipped: print(f'Scenes: {len(self.skipped)} element rows skipped (no LDraw file or unknown colour name):', self.skipped)
         if mode == 'part': keys = sorted({p for p, _ in self.parts}); self.info = [(p, None) for p in keys]; self.cls = {p: i for i, p in enumerate(keys)}; self.names = keys
         else: self.info = elems; self.cls = {k: i for i, k in enumerate(self.parts)}; self.names = [f'{p}_{c}' for p, c in elems]
         allb = list(csv.DictReader(open('data/boxes.csv')))
@@ -46,8 +51,8 @@ class Scenes:
         def render(plate):
             tower = R.make_tower(self.parts, rng, plate=plate, mono=self.mono)
             return tower, *R.render_scene(tower, size=700, rng=rng, zoom=float(rng.uniform(0.75, 0.95)), el=float(rng.uniform(0.05, 0.6)))
-        try: tower, rgba, ids = render(bool(rng.random() < 0.5))
-        except Exception: tower, rgba, ids = render(False)   # no 3028 plate file: plain wall
+        try: tower, rgba, ids = render(bool(rng.random() < self.plate_p))
+        except Exception as e: self.fallbacks += 1; self.last_error = repr(e)[:120]; tower, rgba, ids = render(False)   # no 3028 plate file (or any render error): plain wall, but counted
         ys, xs = np.where(rgba[..., 3] > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1; rgba, ids = rgba[y0:y1, x0:x1], ids[y0:y1, x0:x1]
         f = min(rng.uniform(300, 620) / rgba.shape[1], 700 / rgba.shape[0])
         rgba = cv2.resize(rgba, None, fx=f, fy=f, interpolation=cv2.INTER_AREA); ids = cv2.resize(ids, (rgba.shape[1], rgba.shape[0]), interpolation=cv2.INTER_NEAREST); h, w = ids.shape
@@ -75,6 +80,11 @@ class Scenes:
                 if tower[n - 1]['part'] != '60607': continue
                 near = cv2.dilate((full == n).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0; hit = [f for f in frames if (near & (full == f)).any()]
                 if hit: full[full == n] = hit[0]
+        if self.merge_runs:   # shortcut: only the plain 1xN bricks (1x1, 1x2, 1x4, 1x6, 1x8 by their usual part numbers, not checked against the part names); slopes and arches stay single
+            plain = sorted((n for n in np.unique(ids)[1:] if tower[n - 1]['part'] in ('3005', '3004', '3010', '3009', '3008')), key=lambda n: (tower[n - 1]['base'], tower[n - 1]['color'], tower[n - 1]['i'])); root = {n: n for n in plain}
+            for a, b in zip(plain, plain[1:]):
+                A, B = tower[a - 1], tower[b - 1]
+                if (A['base'], A['color'], A['h']) == (B['base'], B['color'], B['h']) and A['i'] + A['w'] == B['i']: root[b] = root[a]; full[full == b] = root[a]
         for n in np.unique(ids)[1:]:
             k = self.key(tower[n - 1])
             if k not in self.cls: continue   # the 3028 base plate is not a brick to cut

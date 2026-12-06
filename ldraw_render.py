@@ -236,4 +236,5 @@ def to_ldr(bricks, path):
     for b in bricks:
         Ry, ctr = _place(b); x, y, z = ctr - Ry @ _dims(b['part'])[0]
         lines.append(f"1 {b['color']} {x:g} {y:g} {z:g} " + ' '.join(f'{v:g}' for v in Ry.ravel()) + f" {b['part']}.dat")
-    open(path, 'w').write('\n'.join(lines) + '\n')
+    os.makedirs(os.path.dirname(path) or '.', exist_ok=True)
+    with open(path, 'w') as f: f.write('\n'.join(lines) + '\n')

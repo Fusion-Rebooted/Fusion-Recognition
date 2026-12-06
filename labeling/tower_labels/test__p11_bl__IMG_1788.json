@@ -6,139 +6,312 @@
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          377.0,
+          340.0,
+          157.0
+        ],
+        [
+          339.0,
+          166.0
+        ],
+        [
+          343.0,
+          197.0
+        ],
+        [
+          347.0,
+          199.0
+        ],
+        [
+          375.0,
+          198.0
+        ],
+        [
+          376.0,
+          185.0
+        ],
+        [
+          373.0,
+          158.0
+        ],
+        [
+          369.0,
+          156.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          298.0,
+          113.0
+        ],
+        [
+          300.0,
+          145.0
+        ],
+        [
+          305.0,
+          152.0
+        ],
+        [
+          312.0,
+          154.0
+        ],
+        [
+          315.0,
+          160.0
+        ],
+        [
+          521.0,
+          159.0
+        ],
+        [
+          529.0,
+          155.0
+        ],
+        [
+          529.0,
+          140.0
+        ],
+        [
+          532.0,
+          136.0
+        ],
+        [
+          531.0,
+          130.0
+        ],
+        [
+          523.0,
+          126.0
+        ],
+        [
+          524.0,
+          115.0
+        ],
+        [
+          519.0,
+          111.0
+        ],
+        [
+          428.0,
+          112.0
+        ],
+        [
+          321.0,
+          109.0
+        ],
+        [
+          302.0,
+          110.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          346.0,
+          202.0
+        ],
+        [
+          346.0,
+          232.0
+        ],
+        [
+          349.0,
+          238.0
+        ],
+        [
+          378.0,
+          238.0
+        ],
+        [
+          376.0,
+          202.0
+        ],
+        [
+          372.0,
+          200.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          378.0,
           158.0
         ],
         [
           377.0,
-          184.0
+          177.0
         ],
         [
-          381.0,
-          217.0
+          382.0,
+          238.0
         ],
         [
-          381.0,
-          239.0
-        ],
-        [
-          416.0,
-          241.0
+          394.0,
+          240.0
         ],
         [
           450.0,
           240.0
         ],
         [
-          449.0,
+          450.0,
+          161.0
+        ],
+        [
+          434.0,
+          159.0
+        ],
+        [
+          424.0,
+          164.0
+        ],
+        [
+          407.0,
+          163.0
+        ],
+        [
+          400.0,
           158.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          486.0,
-          458.0
+          453.0,
+          202.0
+        ],
+        [
+          453.0,
+          240.0
+        ],
+        [
+          473.0,
+          242.0
+        ],
+        [
+          483.0,
+          240.0
+        ],
+        [
+          483.0,
+          203.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          454.0,
+          161.0
+        ],
+        [
+          452.0,
+          171.0
+        ],
+        [
+          453.0,
+          199.0
+        ],
+        [
+          483.0,
+          200.0
         ],
         [
           485.0,
-          474.0
-        ],
-        [
-          490.0,
-          477.0
-        ],
-        [
-          492.0,
-          481.0
-        ],
-        [
-          492.0,
-          498.0
+          197.0
         ],
         [
           484.0,
-          503.0
-        ],
-        [
-          485.0,
-          527.0
-        ],
-        [
-          595.0,
-          527.0
-        ],
-        [
-          595.0,
-          507.0
-        ],
-        [
-          589.0,
-          502.0
-        ],
-        [
-          588.0,
-          497.0
-        ],
-        [
-          590.0,
-          482.0
-        ],
-        [
-          599.0,
-          478.0
-        ],
-        [
-          600.0,
-          466.0
-        ],
-        [
-          598.0,
-          460.0
-        ],
-        [
-          590.0,
-          456.0
-        ],
-        [
-          587.0,
-          451.0
-        ],
-        [
-          498.0,
-          451.0
-        ],
-        [
-          492.0,
-          456.0
+          161.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          382.0,
+          383.0,
           243.0
         ],
         [
-          382.0,
+          384.0,
+          277.0
+        ],
+        [
+          399.0,
           279.0
         ],
         [
@@ -146,2098 +319,1471 @@
           279.0
         ],
         [
-          451.0,
-          243.0
+          450.0,
+          244.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
-      "points": [
-        [
-          392.0,
-          385.0
-        ],
-        [
-          393.0,
-          414.0
-        ],
-        [
-          453.0,
-          414.0
-        ],
-        [
-          453.0,
-          385.0
-        ]
-      ],
       "group_id": null,
-      "description": "cutter guess",
       "difficult": false,
       "shape_type": "polygon",
-      "flags": {}
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          318.0,
+          283.0
+        ],
+        [
+          319.0,
+          310.0
+        ],
+        [
+          324.0,
+          314.0
+        ],
+        [
+          512.0,
+          318.0
+        ],
+        [
+          517.0,
+          314.0
+        ],
+        [
+          517.0,
+          286.0
+        ],
+        [
+          513.0,
+          283.0
+        ],
+        [
+          334.0,
+          279.0
+        ],
+        [
+          322.0,
+          280.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          549.0,
-          355.0
+          312.0,
+          384.0
         ],
         [
-          549.0,
+          311.0,
+          388.0
+        ],
+        [
+          315.0,
+          397.0
+        ],
+        [
+          321.0,
+          405.0
+        ],
+        [
+          332.0,
+          412.0
+        ],
+        [
+          344.0,
+          414.0
+        ],
+        [
+          360.0,
+          413.0
+        ],
+        [
+          360.0,
+          393.0
+        ],
+        [
+          357.0,
+          384.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          293.0,
+          353.0
+        ],
+        [
+          297.0,
+          379.0
+        ],
+        [
+          302.0,
+          383.0
+        ],
+        [
+          307.0,
           381.0
         ],
         [
-          552.0,
+          416.0,
+          382.0
+        ],
+        [
+          420.0,
+          379.0
+        ],
+        [
+          419.0,
+          354.0
+        ],
+        [
+          415.0,
+          351.0
+        ],
+        [
+          298.0,
+          349.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          362.0,
+          384.0
+        ],
+        [
+          361.0,
+          407.0
+        ],
+        [
+          363.0,
+          413.0
+        ],
+        [
+          381.0,
+          414.0
+        ],
+        [
+          389.0,
+          412.0
+        ],
+        [
+          388.0,
+          385.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          391.0,
+          387.0
+        ],
+        [
+          393.0,
+          413.0
+        ],
+        [
+          449.0,
+          415.0
+        ],
+        [
+          453.0,
+          412.0
+        ],
+        [
+          452.0,
+          386.0
+        ],
+        [
+          395.0,
+          384.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          422.0,
+          353.0
+        ],
+        [
+          485.0,
+          353.0
+        ],
+        [
+          485.0,
+          384.0
+        ],
+        [
+          422.0,
+          384.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          486.0,
+          356.0
+        ],
+        [
+          487.0,
+          383.0
+        ],
+        [
+          500.0,
+          385.0
+        ],
+        [
+          542.0,
+          385.0
+        ],
+        [
+          546.0,
+          382.0
+        ],
+        [
+          547.0,
+          357.0
+        ],
+        [
+          544.0,
+          354.0
+        ],
+        [
+          490.0,
+          353.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          549.0,
+          357.0
+        ],
+        [
+          549.0,
+          383.0
+        ],
+        [
+          606.0,
           385.0
         ],
         [
           610.0,
-          384.0
-        ],
-        [
-          612.0,
-          355.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          486.0,
-          356.0
-        ],
-        [
-          488.0,
-          385.0
-        ],
-        [
-          545.0,
-          385.0
-        ],
-        [
-          547.0,
-          383.0
-        ],
-        [
-          547.0,
-          354.0
-        ],
-        [
-          487.0,
-          354.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          371.0,
-          47.0
-        ],
-        [
-          371.0,
-          104.0
-        ],
-        [
-          373.0,
-          109.0
-        ],
-        [
-          447.0,
-          111.0
-        ],
-        [
-          450.0,
-          91.0
-        ],
-        [
-          454.0,
-          88.0
-        ],
-        [
-          454.0,
-          52.0
-        ],
-        [
-          451.0,
-          48.0
-        ],
-        [
-          417.0,
-          47.0
-        ],
-        [
-          415.0,
-          52.0
-        ],
-        [
-          408.0,
-          54.0
-        ],
-        [
-          404.0,
-          53.0
-        ],
-        [
-          400.0,
-          47.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          422.0,
-          356.0
-        ],
-        [
-          422.0,
           382.0
         ],
         [
-          484.0,
+          611.0,
+          356.0
+        ],
+        [
+          553.0,
+          354.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          612.0,
           383.0
         ],
         [
-          484.0,
-          354.0
-        ],
-        [
-          424.0,
-          354.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          648.0,
-          305.0
-        ],
-        [
-          648.0,
-          354.0
-        ],
-        [
-          712.0,
-          354.0
-        ],
-        [
-          712.0,
-          349.0
-        ],
-        [
-          704.0,
-          332.0
-        ],
-        [
-          682.0,
-          311.0
-        ],
-        [
-          680.0,
-          307.0
-        ],
-        [
-          681.0,
-          305.0
-        ],
-        [
-          693.0,
-          311.0
-        ],
-        [
-          689.0,
-          309.0
-        ],
-        [
-          689.0,
-          306.0
-        ],
-        [
-          686.0,
-          303.0
-        ],
-        [
-          657.0,
-          303.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          484.0,
-          48.0
-        ],
-        [
-          480.0,
-          53.0
-        ],
-        [
-          480.0,
-          97.0
-        ],
-        [
-          483.0,
-          99.0
-        ],
-        [
-          489.0,
-          112.0
-        ],
-        [
-          529.0,
-          111.0
-        ],
-        [
-          533.0,
-          106.0
-        ],
-        [
-          535.0,
-          89.0
-        ],
-        [
-          535.0,
-          58.0
-        ],
-        [
-          533.0,
-          53.0
-        ],
-        [
-          525.0,
-          45.0
-        ],
-        [
-          489.0,
-          45.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          455.0,
-          387.0
-        ],
-        [
-          455.0,
-          435.0
-        ],
-        [
-          457.0,
-          444.0
-        ],
-        [
-          485.0,
-          445.0
-        ],
-        [
-          489.0,
-          447.0
-        ],
-        [
-          499.0,
-          421.0
-        ],
-        [
-          506.0,
-          415.0
-        ],
-        [
-          507.0,
-          412.0
-        ],
-        [
-          513.0,
-          411.0
-        ],
-        [
-          514.0,
-          409.0
-        ],
-        [
-          527.0,
-          404.0
-        ],
-        [
-          524.0,
-          400.0
-        ],
-        [
-          535.0,
-          395.0
-        ],
-        [
-          556.0,
-          395.0
-        ],
-        [
-          562.0,
-          400.0
-        ],
-        [
-          562.0,
-          404.0
-        ],
-        [
-          576.0,
-          408.0
-        ],
-        [
-          591.0,
-          424.0
-        ],
-        [
-          594.0,
-          431.0
-        ],
-        [
-          594.0,
-          438.0
-        ],
-        [
-          597.0,
-          443.0
-        ],
-        [
-          598.0,
-          458.0
-        ],
-        [
-          602.0,
-          472.0
-        ],
-        [
-          629.0,
-          472.0
-        ],
-        [
-          635.0,
-          464.0
-        ],
-        [
-          638.0,
-          464.0
-        ],
-        [
-          642.0,
-          453.0
-        ],
-        [
-          643.0,
-          426.0
-        ],
-        [
-          642.0,
-          419.0
-        ],
-        [
-          640.0,
-          433.0
-        ],
-        [
-          638.0,
-          434.0
-        ],
-        [
-          637.0,
-          418.0
-        ],
-        [
-          643.0,
-          408.0
-        ],
-        [
-          641.0,
-          405.0
-        ],
-        [
-          643.0,
-          402.0
-        ],
-        [
-          643.0,
-          390.0
-        ],
-        [
-          615.0,
-          389.0
-        ],
-        [
-          609.0,
-          387.0
-        ],
-        [
-          567.0,
+          616.0,
           386.0
         ],
         [
-          486.0,
-          387.0
+          640.0,
+          386.0
         ],
         [
-          480.0,
-          385.0
+          656.0,
+          376.0
         ],
         [
-          457.0,
-          385.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          306.0,
-          263.0
-        ],
-        [
-          306.0,
-          278.0
-        ],
-        [
-          309.0,
-          276.0
-        ],
-        [
-          314.0,
-          278.0
-        ],
-        [
-          383.0,
-          278.0
-        ],
-        [
-          381.0,
-          257.0
-        ],
-        [
-          382.0,
-          243.0
-        ],
-        [
-          380.0,
-          241.0
-        ],
-        [
-          349.0,
-          242.0
-        ],
-        [
-          339.0,
-          232.0
-        ],
-        [
-          333.0,
-          232.0
-        ],
-        [
-          317.0,
-          246.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          523.0,
-          254.0
-        ],
-        [
-          500.0,
-          231.0
-        ],
-        [
-          492.0,
-          227.0
-        ],
-        [
-          487.0,
-          233.0
-        ],
-        [
-          487.0,
-          240.0
-        ],
-        [
-          483.0,
-          243.0
-        ],
-        [
-          453.0,
-          244.0
-        ],
-        [
-          453.0,
-          279.0
-        ],
-        [
-          519.0,
-          280.0
-        ],
-        [
-          521.0,
-          275.0
-        ],
-        [
-          520.0,
-          261.0
-        ],
-        [
-          521.0,
-          260.0
-        ],
-        [
-          523.0,
-          262.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          357.0,
-          318.0
-        ],
-        [
-          357.0,
-          322.0
-        ],
-        [
-          367.0,
-          318.0
-        ],
-        [
-          370.0,
-          320.0
-        ],
-        [
-          370.0,
-          322.0
-        ],
-        [
-          363.0,
-          328.0
-        ],
-        [
-          357.0,
-          330.0
-        ],
-        [
-          357.0,
-          350.0
-        ],
-        [
-          421.0,
-          350.0
-        ],
-        [
-          421.0,
-          318.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          453.0,
-          158.0
-        ],
-        [
-          453.0,
-          199.0
-        ],
-        [
-          484.0,
-          199.0
-        ],
-        [
-          486.0,
-          197.0
-        ],
-        [
-          486.0,
-          158.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          324.0,
-          279.0
-        ],
-        [
-          324.0,
-          314.0
-        ],
-        [
-          351.0,
-          314.0
-        ],
-        [
-          361.0,
-          316.0
-        ],
-        [
-          395.0,
-          315.0
-        ],
-        [
-          442.0,
-          317.0
-        ],
-        [
-          519.0,
-          317.0
-        ],
-        [
-          519.0,
-          283.0
-        ],
-        [
-          455.0,
-          282.0
-        ],
-        [
-          443.0,
-          280.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          338.0,
-          157.0
-        ],
-        [
-          338.0,
-          196.0
-        ],
-        [
-          345.0,
-          198.0
-        ],
-        [
-          377.0,
-          198.0
-        ],
-        [
-          375.0,
-          157.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          293.0,
-          350.0
-        ],
-        [
-          293.0,
-          378.0
-        ],
-        [
-          297.0,
-          380.0
-        ],
-        [
-          387.0,
-          381.0
-        ],
-        [
-          400.0,
-          383.0
-        ],
-        [
-          418.0,
-          383.0
-        ],
-        [
-          421.0,
-          381.0
-        ],
-        [
-          419.0,
-          352.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          426.0,
-          446.0
-        ],
-        [
-          426.0,
-          472.0
-        ],
-        [
-          483.0,
-          472.0
-        ],
-        [
-          482.0,
-          446.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          289.0,
-          383.0
-        ],
-        [
-          289.0,
-          391.0
-        ],
-        [
-          320.0,
-          416.0
-        ],
-        [
-          357.0,
-          415.0
-        ],
-        [
-          361.0,
-          412.0
-        ],
-        [
-          358.0,
-          383.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          251.0,
-          333.0
-        ],
-        [
-          251.0,
-          348.0
-        ],
-        [
-          319.0,
-          349.0
-        ],
-        [
-          319.0,
-          314.0
-        ],
-        [
-          317.0,
-          303.0
-        ],
-        [
-          311.0,
-          295.0
-        ],
-        [
-          285.0,
-          295.0
-        ],
-        [
-          278.0,
-          302.0
-        ],
-        [
-          278.0,
-          304.0
-        ],
-        [
-          274.0,
-          306.0
-        ],
-        [
-          271.0,
-          312.0
-        ],
-        [
-          276.0,
-          307.0
-        ],
-        [
-          283.0,
-          304.0
-        ],
-        [
-          284.0,
-          306.0
-        ],
-        [
-          281.0,
-          310.0
-        ],
-        [
-          269.0,
-          319.0
-        ],
-        [
-          267.0,
-          323.0
-        ],
-        [
-          264.0,
-          322.0
-        ],
-        [
-          268.0,
-          314.0
-        ],
-        [
-          263.0,
-          316.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          361.0,
-          384.0
-        ],
-        [
-          362.0,
-          412.0
-        ],
-        [
-          391.0,
-          412.0
-        ],
-        [
-          391.0,
-          384.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          370.0,
-          501.0
-        ],
-        [
-          370.0,
-          524.0
-        ],
-        [
-          372.0,
-          526.0
-        ],
-        [
-          427.0,
-          525.0
-        ],
-        [
-          427.0,
-          509.0
-        ],
-        [
-          424.0,
-          501.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          294.0,
-          41.0
-        ],
-        [
-          284.0,
-          52.0
-        ],
-        [
-          284.0,
-          83.0
-        ],
-        [
-          287.0,
-          106.0
-        ],
-        [
-          291.0,
-          109.0
-        ],
-        [
-          325.0,
-          109.0
-        ],
-        [
-          335.0,
-          107.0
-        ],
-        [
-          335.0,
-          103.0
-        ],
-        [
-          344.0,
-          94.0
-        ],
-        [
-          344.0,
-          53.0
-        ],
-        [
-          342.0,
-          48.0
-        ],
-        [
-          331.0,
-          41.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          337.0,
-          198.0
-        ],
-        [
-          337.0,
-          232.0
-        ],
-        [
-          341.0,
-          232.0
-        ],
-        [
-          347.0,
-          240.0
-        ],
-        [
-          380.0,
-          240.0
-        ],
-        [
-          379.0,
-          205.0
-        ],
-        [
-          377.0,
-          198.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          321.0,
-          317.0
-        ],
-        [
-          321.0,
-          349.0
-        ],
-        [
-          353.0,
-          349.0
-        ],
-        [
-          353.0,
-          341.0
-        ],
-        [
-          363.0,
-          331.0
-        ],
-        [
-          363.0,
-          317.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          336.0,
-          444.0
-        ],
-        [
-          336.0,
-          466.0
-        ],
-        [
-          341.0,
-          471.0
-        ],
-        [
-          353.0,
-          472.0
-        ],
-        [
-          364.0,
-          470.0
-        ],
-        [
-          365.0,
-          449.0
-        ],
-        [
-          363.0,
-          444.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          452.0,
-          200.0
-        ],
-        [
-          452.0,
-          240.0
-        ],
-        [
-          486.0,
-          240.0
-        ],
-        [
-          486.0,
-          201.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          365.0,
-          446.0
-        ],
-        [
-          367.0,
-          474.0
-        ],
-        [
-          364.0,
-          479.0
-        ],
-        [
-          365.0,
-          498.0
-        ],
-        [
-          415.0,
-          500.0
-        ],
-        [
-          425.0,
-          498.0
-        ],
-        [
-          424.0,
-          446.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          611.0,
-          385.0
-        ],
-        [
-          614.0,
-          387.0
-        ],
-        [
-          642.0,
-          387.0
-        ],
-        [
-          675.0,
-          363.0
-        ],
-        [
-          676.0,
-          356.0
-        ],
-        [
-          611.0,
-          356.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          427.0,
-          475.0
-        ],
-        [
-          427.0,
-          525.0
-        ],
-        [
-          431.0,
-          527.0
-        ],
-        [
-          482.0,
-          527.0
-        ],
-        [
-          484.0,
-          475.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          292.0,
-          110.0
-        ],
-        [
-          292.0,
-          154.0
-        ],
-        [
-          294.0,
-          157.0
-        ],
-        [
-          300.0,
-          157.0
-        ],
-        [
-          301.0,
-          155.0
-        ],
-        [
-          311.0,
-          156.0
-        ],
-        [
-          317.0,
-          154.0
-        ],
-        [
-          373.0,
-          154.0
-        ],
-        [
-          377.0,
-          156.0
-        ],
-        [
-          457.0,
-          155.0
-        ],
-        [
-          480.0,
-          157.0
-        ],
-        [
-          531.0,
-          156.0
-        ],
-        [
-          531.0,
-          112.0
-        ],
-        [
-          490.0,
-          114.0
-        ],
-        [
-          486.0,
-          109.0
-        ],
-        [
-          479.0,
-          91.0
-        ],
-        [
-          461.0,
-          91.0
-        ],
-        [
-          457.0,
-          98.0
-        ],
-        [
-          451.0,
-          102.0
-        ],
-        [
-          450.0,
-          108.0
-        ],
-        [
-          447.0,
-          112.0
-        ],
-        [
-          375.0,
-          111.0
-        ],
-        [
-          371.0,
-          108.0
-        ],
-        [
-          368.0,
-          98.0
-        ],
-        [
-          363.0,
-          93.0
-        ],
-        [
-          358.0,
-          91.0
-        ],
-        [
-          347.0,
-          91.0
-        ],
-        [
-          336.0,
-          103.0
-        ],
-        [
-          336.0,
-          107.0
-        ],
-        [
-          330.0,
-          110.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          339.0,
-          473.0
-        ],
-        [
-          339.0,
-          497.0
-        ],
-        [
-          342.0,
-          500.0
-        ],
-        [
-          351.0,
-          500.0
-        ],
-        [
-          355.0,
-          497.0
-        ],
-        [
-          360.0,
-          488.0
-        ],
-        [
-          363.0,
-          475.0
-        ],
-        [
-          362.0,
-          473.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          363.0,
-          525.0
+          672.0,
+          362.0
         ],
         [
-          363.0,
-          551.0
+          673.0,
+          358.0
         ],
         [
-          373.0,
-          553.0
+          669.0,
+          355.0
         ],
         [
           615.0,
-          553.0
-        ],
-        [
-          615.0,
-          549.0
-        ],
-        [
-          618.0,
-          545.0
-        ],
-        [
-          618.0,
-          528.0
-        ],
-        [
-          615.0,
-          525.0
-        ],
-        [
-          599.0,
-          525.0
-        ],
-        [
-          591.0,
-          530.0
-        ],
-        [
-          509.0,
-          528.0
-        ],
-        [
-          450.0,
-          529.0
-        ],
-        [
-          435.0,
-          528.0
-        ],
-        [
-          431.0,
-          526.0
-        ],
-        [
-          426.0,
-          528.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          596.0,
-          482.0
-        ],
-        [
-          596.0,
-          525.0
-        ],
-        [
-          596.0,
-          519.0
-        ],
-        [
-          599.0,
-          515.0
-        ],
-        [
-          605.0,
-          517.0
+          355.0
         ],
         [
           612.0,
-          525.0
-        ],
-        [
-          621.0,
-          525.0
-        ],
-        [
-          627.0,
-          522.0
-        ],
-        [
-          652.0,
-          524.0
-        ],
-        [
-          652.0,
-          500.0
-        ],
-        [
-          638.0,
-          488.0
-        ],
-        [
-          634.0,
-          488.0
-        ],
-        [
-          622.0,
-          499.0
-        ],
-        [
-          604.0,
-          500.0
-        ],
-        [
-          599.0,
-          493.0
-        ],
-        [
-          599.0,
-          482.0
+          368.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
-      "points": [
-        [
-          488.0,
-          112.0
-        ],
-        [
-          488.0,
-          157.0
-        ],
-        [
-          530.0,
-          158.0
-        ],
-        [
-          533.0,
-          153.0
-        ],
-        [
-          533.0,
-          112.0
-        ]
-      ],
       "group_id": null,
-      "description": "cutter guess",
       "difficult": false,
       "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          504.0,
-          319.0
-        ],
-        [
-          504.0,
-          351.0
-        ],
-        [
-          609.0,
-          354.0
-        ],
-        [
-          646.0,
-          353.0
-        ],
-        [
-          649.0,
-          305.0
-        ],
-        [
-          643.0,
-          305.0
-        ],
-        [
-          637.0,
-          301.0
-        ],
-        [
-          625.0,
-          301.0
-        ],
-        [
-          615.0,
-          305.0
-        ],
-        [
-          608.0,
-          304.0
-        ],
-        [
-          603.0,
-          301.0
-        ],
-        [
-          579.0,
-          301.0
-        ],
-        [
-          577.0,
-          303.0
-        ],
-        [
-          573.0,
-          301.0
-        ],
-        [
-          559.0,
-          301.0
-        ],
-        [
-          555.0,
-          304.0
-        ],
-        [
-          545.0,
-          304.0
-        ],
-        [
-          542.0,
-          301.0
-        ],
-        [
-          527.0,
-          301.0
-        ],
-        [
-          519.0,
-          306.0
-        ],
-        [
-          517.0,
-          312.0
-        ],
-        [
-          507.0,
-          314.0
-        ],
-        [
-          515.0,
-          317.0
-        ],
-        [
-          515.0,
-          319.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          576.0,
-          304.0
-        ],
-        [
-          573.0,
-          302.0
-        ],
-        [
-          559.0,
-          302.0
-        ],
-        [
-          556.0,
-          304.0
-        ],
-        [
-          527.0,
-          302.0
-        ],
-        [
-          520.0,
-          306.0
-        ],
-        [
-          519.0,
-          316.0
-        ],
-        [
-          517.0,
-          319.0
-        ],
-        [
-          453.0,
-          317.0
-        ],
-        [
-          424.0,
-          318.0
-        ],
-        [
-          423.0,
-          349.0
-        ],
-        [
-          471.0,
-          352.0
-        ],
-        [
-          546.0,
-          352.0
-        ],
-        [
-          552.0,
-          349.0
-        ],
-        [
-          560.0,
-          353.0
-        ],
-        [
-          576.0,
-          353.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          363.0,
-          415.0
-        ],
-        [
-          363.0,
-          443.0
-        ],
-        [
-          365.0,
-          444.0
-        ],
-        [
-          412.0,
-          443.0
-        ],
-        [
-          448.0,
-          445.0
-        ],
-        [
-          454.0,
-          443.0
-        ],
-        [
-          454.0,
+          335.0,
           417.0
         ],
         [
-          452.0,
-          415.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          427.0,
-          474.0
-        ],
-        [
-          427.0,
-          499.0
-        ],
-        [
-          431.0,
-          501.0
-        ],
-        [
-          483.0,
-          500.0
-        ],
-        [
-          483.0,
-          474.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
-          456.0,
-          475.0
-        ],
-        [
-          456.0,
-          501.0
-        ],
-        [
-          483.0,
-          500.0
-        ],
-        [
-          484.0,
-          475.0
-        ]
-      ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
-    },
-    {
-      "label": "unknown",
-      "score": null,
-      "points": [
-        [
           334.0,
-          416.0
+          427.0
         ],
         [
-          334.0,
-          443.0
+          337.0,
+          442.0
         ],
         [
-          363.0,
-          443.0
+          345.0,
+          444.0
         ],
         [
           362.0,
-          416.0
+          442.0
+        ],
+        [
+          361.0,
+          418.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          316.0,
-          496.0
+          363.0,
+          445.0
         ],
         [
-          316.0,
+          337.0,
+          446.0
+        ],
+        [
+          339.0,
+          471.0
+        ],
+        [
+          347.0,
+          473.0
+        ],
+        [
+          364.0,
+          472.0
+        ],
+        [
+          365.0,
+          457.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          423.0,
+          448.0
+        ],
+        [
+          419.0,
+          445.0
+        ],
+        [
+          409.0,
+          444.0
+        ],
+        [
+          367.0,
+          446.0
+        ],
+        [
+          367.0,
+          471.0
+        ],
+        [
+          371.0,
+          474.0
+        ],
+        [
+          422.0,
+          473.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          360.0,
+          419.0
+        ],
+        [
+          363.0,
+          441.0
+        ],
+        [
+          367.0,
+          444.0
+        ],
+        [
+          449.0,
+          444.0
+        ],
+        [
+          453.0,
+          441.0
+        ],
+        [
+          453.0,
+          420.0
+        ],
+        [
+          448.0,
+          416.0
+        ],
+        [
+          364.0,
+          416.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          425.0,
+          449.0
+        ],
+        [
+          426.0,
+          471.0
+        ],
+        [
+          479.0,
+          473.0
+        ],
+        [
+          483.0,
+          470.0
+        ],
+        [
+          482.0,
+          448.0
+        ],
+        [
+          429.0,
+          446.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          370.0,
+          503.0
+        ],
+        [
+          370.0,
+          519.0
+        ],
+        [
+          372.0,
           524.0
         ],
         [
-          350.0,
-          524.0
+          423.0,
+          526.0
         ],
         [
-          355.0,
-          509.0
+          427.0,
+          523.0
         ],
         [
-          354.0,
+          425.0,
+          502.0
+        ],
+        [
+          374.0,
+          500.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          485.0,
+          458.0
+        ],
+        [
+          484.0,
+          474.0
+        ],
+        [
+          493.0,
+          482.0
+        ],
+        [
+          493.0,
+          498.0
+        ],
+        [
+          486.0,
+          502.0
+        ],
+        [
+          484.0,
+          508.0
+        ],
+        [
+          485.0,
+          526.0
+        ],
+        [
+          594.0,
+          527.0
+        ],
+        [
+          595.0,
+          506.0
+        ],
+        [
+          587.0,
+          500.0
+        ],
+        [
+          589.0,
+          482.0
+        ],
+        [
+          599.0,
+          476.0
+        ],
+        [
+          596.0,
+          460.0
+        ],
+        [
+          585.0,
+          457.0
+        ],
+        [
+          577.0,
+          459.0
+        ],
+        [
+          557.0,
+          457.0
+        ],
+        [
+          532.0,
+          458.0
+        ],
+        [
+          527.0,
+          456.0
+        ],
+        [
+          521.0,
+          458.0
+        ],
+        [
+          501.0,
+          456.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          599.0,
+          479.0
+        ],
+        [
+          599.0,
+          500.0
+        ],
+        [
+          606.0,
+          501.0
+        ],
+        [
+          626.0,
+          495.0
+        ],
+        [
+          627.0,
+          478.0
+        ],
+        [
+          606.0,
+          475.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          293.0,
+          46.0
+        ],
+        [
+          337.0,
+          46.0
+        ],
+        [
+          337.0,
+          110.0
+        ],
+        [
+          293.0,
+          110.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          371.0,
+          47.0
+        ],
+        [
+          447.0,
+          47.0
+        ],
+        [
+          447.0,
+          110.0
+        ],
+        [
+          371.0,
+          110.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          487.0,
+          47.0
+        ],
+        [
+          525.0,
+          47.0
+        ],
+        [
+          525.0,
+          110.0
+        ],
+        [
+          487.0,
+          110.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          315.0,
+          278.0
+        ],
+        [
+          315.0,
+          268.0
+        ],
+        [
+          336.0,
+          238.0
+        ],
+        [
+          382.0,
+          238.0
+        ],
+        [
+          382.0,
+          278.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          452.0,
+          242.0
+        ],
+        [
+          488.0,
+          242.0
+        ],
+        [
+          516.0,
+          268.0
+        ],
+        [
+          516.0,
+          278.0
+        ],
+        [
+          452.0,
+          278.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          257.0,
+          340.0
+        ],
+        [
+          262.0,
+          332.0
+        ],
+        [
+          287.0,
+          308.0
+        ],
+        [
+          292.0,
+          300.0
+        ],
+        [
+          314.0,
+          299.0
+        ],
+        [
+          318.0,
+          306.0
+        ],
+        [
+          318.0,
+          351.0
+        ],
+        [
+          262.0,
+          351.0
+        ],
+        [
+          257.0,
+          348.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          320.0,
+          318.0
+        ],
+        [
+          511.0,
+          318.0
+        ],
+        [
+          511.0,
+          305.0
+        ],
+        [
+          648.0,
+          305.0
+        ],
+        [
+          648.0,
+          352.0
+        ],
+        [
+          320.0,
+          352.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          648.0,
+          320.0
+        ],
+        [
+          656.0,
+          318.0
+        ],
+        [
+          658.0,
+          306.0
+        ],
+        [
+          668.0,
+          303.0
+        ],
+        [
+          678.0,
+          306.0
+        ],
+        [
+          683.0,
+          313.0
+        ],
+        [
+          693.0,
+          324.0
+        ],
+        [
+          703.0,
+          336.0
+        ],
+        [
+          712.0,
+          346.0
+        ],
+        [
+          713.0,
+          354.0
+        ],
+        [
+          648.0,
+          354.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          455.0,
+          384.0
+        ],
+        [
+          641.0,
+          384.0
+        ],
+        [
+          641.0,
+          452.0
+        ],
+        [
+          611.0,
+          452.0
+        ],
+        [
+          611.0,
+          425.0
+        ],
+        [
+          610.456748697237,
+          420.9536880411784
+        ],
+        [
+          608.8362899693558,
+          416.97660960182185
+        ],
+        [
+          606.1663503144667,
+          413.1368135966822
+        ],
+        [
+          602.4926131403118,
+          409.5
+        ],
+        [
+          597.8779371084935,
+          406.12839570072964
+        ],
+        [
+          592.4012806053457,
+          403.079689783217
+        ],
+        [
+          586.1563507420537,
+          400.4060464509717
+        ],
+        [
+          579.25,
+          398.1532124826824
+        ],
+        [
+          571.8003979551833,
+          396.3597344921501
+        ],
+        [
+          563.93500936401,
+          395.05629938503887
+        ],
+        [
+          555.7884132059733,
+          394.2652092974119
+        ],
+        [
+          547.5,
+          394.0
+        ],
+        [
+          539.2115867940267,
+          394.2652092974119
+        ],
+        [
+          531.06499063599,
+          395.05629938503887
+        ],
+        [
+          523.1996020448169,
+          396.3597344921501
+        ],
+        [
+          515.75,
+          398.1532124826824
+        ],
+        [
+          508.84364925794625,
+          400.4060464509717
+        ],
+        [
+          502.59871939465427,
+          403.079689783217
+        ],
+        [
+          497.1220628915066,
+          406.12839570072964
+        ],
+        [
+          492.50738685968815,
+          409.5
+        ],
+        [
+          488.8336496855333,
+          413.1368135966822
+        ],
+        [
+          486.16371003064415,
+          416.97660960182185
+        ],
+        [
+          484.54325130276305,
+          420.9536880411784
+        ],
+        [
+          484.0,
+          425.0
+        ],
+        [
+          484.0,
+          452.0
+        ],
+        [
+          455.0,
+          452.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          599.0,
+          450.0
+        ],
+        [
+          628.0,
+          450.0
+        ],
+        [
+          628.0,
+          475.0
+        ],
+        [
+          599.0,
+          475.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          340.0,
+          474.0
+        ],
+        [
+          455.0,
+          474.0
+        ],
+        [
+          455.0,
           501.0
         ],
         [
           340.0,
-          500.0
-        ],
-        [
-          338.0,
-          496.0
+          501.0
         ]
       ],
-      "group_id": null,
-      "description": "cutter guess",
-      "difficult": false,
-      "shape_type": "polygon",
-      "flags": {}
+      "description": "SAM hybrid + hand fix"
     },
     {
       "label": "unknown",
       "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
       "points": [
         [
-          599.0,
-          469.0
+          455.0,
+          474.0
+        ],
+        [
+          483.0,
+          474.0
+        ],
+        [
+          483.0,
+          501.0
+        ],
+        [
+          455.0,
+          501.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          427.0,
+          501.0
+        ],
+        [
+          483.0,
+          501.0
+        ],
+        [
+          483.0,
+          528.0
+        ],
+        [
+          427.0,
+          528.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          342.0,
+          500.0
+        ],
+        [
+          370.0,
+          500.0
+        ],
+        [
+          370.0,
+          528.0
+        ],
+        [
+          321.0,
+          528.0
+        ],
+        [
+          319.0,
+          523.0
+        ],
+        [
+          331.0,
+          509.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          598.0,
+          501.0
+        ],
+        [
+          628.0,
+          501.0
+        ],
+        [
+          648.0,
+          518.0
+        ],
+        [
+          648.0,
+          528.0
         ],
         [
           598.0,
-          493.0
-        ],
-        [
-          601.0,
-          499.0
-        ],
-        [
-          625.0,
-          499.0
-        ],
-        [
-          627.0,
-          494.0
-        ],
-        [
-          629.0,
-          470.0
-        ],
-        [
-          611.0,
-          469.0
-        ],
-        [
-          607.0,
-          476.0
-        ],
-        [
-          601.0,
-          469.0
+          528.0
         ]
       ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
       "group_id": null,
-      "description": "cutter guess",
       "difficult": false,
       "shape_type": "polygon",
-      "flags": {}
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          320.0,
+          528.0
+        ],
+        [
+          540.0,
+          528.0
+        ],
+        [
+          540.0,
+          552.0
+        ],
+        [
+          320.0,
+          552.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
+    },
+    {
+      "label": "unknown",
+      "score": null,
+      "group_id": null,
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": [],
+      "review_status": "pending",
+      "points": [
+        [
+          540.0,
+          528.0
+        ],
+        [
+          648.0,
+          528.0
+        ],
+        [
+          648.0,
+          552.0
+        ],
+        [
+          540.0,
+          552.0
+        ]
+      ],
+      "description": "SAM hybrid + hand fix"
     }
   ],
   "imagePath": "../towers/test__p11_bl__IMG_1788.png",

@@ -35,7 +35,9 @@ def _hash(*parts):
 _MEMO = {}
 def _memo(tag, im, fg, fn):
     k = (tag, _hash(im, fg if fg is not None else ''))
-    if k not in _MEMO: _MEMO[k] = fn()
+    if k not in _MEMO:
+        if len(_MEMO) >= 64: _MEMO.pop(next(iter(_MEMO)))   # oldest first: every entry is a full-size array, so a loop over many photos must not keep them all
+        _MEMO[k] = fn()
     return _MEMO[k]
 
 
@@ -76,7 +78,7 @@ def foreground_rect(im, rects):
 
 def foreground(im, base):
     """Tower mask (uint8 0/1) for photo `base`: BiRefNet-lite cut by RECT, else GrabCut in RECT. Cached on disk, so the model runs once per photo, ever."""
-    rects = RECT.get(base, RECT['default']); sess = _session(); f = f'{CACHE}/fg_{_hash(im, rects, bool(sess))}.npy'
+    rects = RECT.get(base, RECT['default']); sess = _session(); f = f'{CACHE}/fg_{_hash(im, rects, bool(sess), os.path.getmtime(MODEL) if sess else 0)}.npy'   # the model file's date is in the key: a replaced model must not load the old model's masks
     if os.path.exists(f): return np.load(f)
     if sess is None: fg = foreground_rect(im, rects)
     else:
@@ -163,7 +165,8 @@ def separate(im, fg, seam=True, color=False, merge=False, erode=2, min_seed=40):
 def cleanup(lab, min_area=MIN_AREA):
     """Merge fragments smaller than min_area into the neighbour they share the longest border with, renumber 1..K. Returns a new array."""
     lab = lab.copy()
-    for i, a in sorted(enumerate(np.bincount(lab.ravel())), key=lambda t: t[1]):
+    for i, _ in sorted(enumerate(np.bincount(lab.ravel())), key=lambda t: t[1]):   # smallest first (by the starting areas)
+        a = int((lab == i).sum())   # recounted: an earlier merge may have made this piece bigger
         if i == 0 or a == 0 or a >= min_area: continue
         m = lab == i; nb = lab[(cv2.dilate(m.astype(np.uint8), K3, iterations=2) > 0) & ~m]; nb = nb[(nb > 0) & (nb != i)]
         lab[m] = np.bincount(nb).argmax() if len(nb) else 0
