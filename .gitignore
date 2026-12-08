@@ -45,3 +45,7 @@ notebooks/cutter_v2_full_backup.ipynb
 
 # graphify knowledge graph
 graphify-out/
+
+# web app: uploaded photos, results and notes; the https certificate
+webapp_data/
+webapp/*.pem

@@ -48,10 +48,15 @@ def _session():
     if _TRIED: return _SESS
     _TRIED = True
     try:
+        try: import torch   # imported first so that onnxruntime-gpu can reuse the CUDA and cuDNN libraries that torch already brought (no separate install)
+        except ImportError: pass
         import onnxruntime as ort
+        try: ort.preload_dlls(directory='')   # onnxruntime-gpu 1.21+: load the CUDA / cuDNN libraries from the nvidia packages in site-packages before the session asks for them
+        except Exception: pass   # the CPU package has no such function
         if os.path.exists(MODEL):
-            so = ort.SessionOptions(); so.enable_cpu_mem_arena = False; so.enable_mem_pattern = False; so.intra_op_num_threads = 4   # the arena never frees 1024x1024 buffers: this is the memory fix
-            _SESS = ort.InferenceSession(MODEL, so, providers=['CPUExecutionProvider'])
+            so = ort.SessionOptions(); so.enable_cpu_mem_arena = False; so.enable_mem_pattern = False; so.intra_op_num_threads = min(8, os.cpu_count() or 4)   # the arena flags above are the memory fix; the threads were 4 (of 16 cores), now up to 8
+            gpu = 'CUDAExecutionProvider' in ort.get_available_providers()   # only with onnxruntime-gpu installed (uninstall plain onnxruntime first); else the CPU as before
+            _SESS = ort.InferenceSession(MODEL, so, providers=(['CUDAExecutionProvider'] if gpu else []) + ['CPUExecutionProvider']); print('foreground: BiRefNet on', _SESS.get_providers()[0])
         else: print(f'foreground: GrabCut rectangles ({MODEL} not found, cwd {os.getcwd()})')
     except ImportError: print('foreground: GrabCut rectangles (onnxruntime is not installed in this kernel)')
     if _SESS: print('foreground: BiRefNet-lite')

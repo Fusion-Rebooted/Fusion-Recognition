@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tower to LDraw</title>
+<style>
+  * { box-sizing: border-box; } body { margin: 0; font-family: system-ui, sans-serif; background: #f2f2f2; color: #222; }
+  header { background: #c0392b; color: #fff; padding: 12px 14px; font-size: 18px; } header a { color: #fff; text-decoration: none; }
+  main { max-width: 760px; margin: 0 auto; padding: 10px; } .card { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  h2 { margin: 0 0 8px; font-size: 17px; } .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { display: inline-block; background: #c0392b; color: #fff; border: 0; border-radius: 8px; padding: 12px 16px; font-size: 16px; cursor: pointer; text-align: center; flex: 1; min-width: 120px; }
+  .btn.alt { background: #555; } .btn.light { background: #ddd; color: #222; } .btn.red { background: #7b1d14; } input[type=file] { display: none; }
+  .item { display: flex; gap: 10px; padding: 8px 0; border-top: 1px solid #eee; text-decoration: none; color: inherit; align-items: center; } .item:first-of-type { border-top: 0; }
+  .item img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; background: #ddd; } .item .t { flex: 1; min-width: 0; font-size: 14px; } .item .t small { color: #666; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: #ddd; } .badge.done { background: #c8e6c9; } .badge.error { background: #ffcdd2; } .badge.running, .badge.loading { background: #fff3c4; } .badge.cancelled { background: #e0e0e0; }
+  .tip { font-size: 14px; padding: 5px 0; } .tip.warn { color: #9a4a00; } .tip.ok { color: #2e6b32; } img.pic { width: 100%; border-radius: 6px; margin-bottom: 8px; background: #eee; }
+  #v3d { width: 100%; height: 60vh; background: #f2f2f2; border-radius: 8px; overflow: hidden; touch-action: none; } textarea { width: 100%; min-height: 70px; font-size: 15px; padding: 8px; border-radius: 6px; border: 1px solid #bbb; }
+  pre { white-space: pre-wrap; font-size: 12px; background: #fdecea; padding: 8px; border-radius: 6px; } .stats { font-size: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; }
+  #live { position: fixed; inset: 0; background: #000; z-index: 10; display: none; flex-direction: column; } #live video { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+  #hud { color: #fff; padding: 8px 12px; font-size: 14px; background: rgba(0,0,0,.75); } #hud .warn { color: #ffb74d; } #hud .ok { color: #81c784; } #livebar { display: flex; gap: 8px; padding: 8px; background: #111; }
+  @media (orientation: landscape) and (max-height: 600px) {   /* phone held sideways: the video takes the left, the readings and buttons the right */
+    #live { display: none; flex-flow: column wrap; } #live video { flex: none; width: 70%; height: 100%; } #hud { width: 30%; flex: 1 1 0; overflow: auto; } #livebar { width: 30%; flex-direction: column; }
+    main { max-width: none; }
+  }
+  #toast { position: fixed; bottom: 12px; left: 12px; right: 12px; background: #333; color: #fff; padding: 10px; border-radius: 8px; display: none; z-index: 20; font-size: 14px; }
+</style>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<header><a href="#/">Tower to LDraw</a></header>
+<main>
+  <div id="home">
+    <div class="card"><h2>New photo</h2>
+      <div class="row">
+        <label class="btn">Camera<input id="inCam" type="file" accept="image/*" capture="environment"></label>
+        <label class="btn alt">Gallery<input id="inGal" type="file" accept="image/*"></label>
+        <button class="btn light" id="btnLive">Live guide</button>
+      </div>
+      <label style="display:block;margin-top:8px;font-size:14px"><input type="checkbox" id="noMask"> test run without the mask model (BiRefNet): faster, the cutter sees the whole photo</label>
+      <p style="font-size:13px;color:#555;margin:8px 0 0">No baseplate is needed. Tips before you shoot: tower fills most of the frame, phone upright and level, even light from the side, no flash, a plain background. Camera and Gallery use the phone's own camera (full size). Live guide shows brightness, glare, sharpness and tilt while you aim, and needs the server started with <code>--https</code>.</p>
+    </div>
+    <div class="card"><h2>History</h2><div id="list">loading...</div></div>
+  </div>
+  <div id="job" style="display:none">
+    <div class="card" id="jhead"></div>
+    <div class="card" id="jtipsCard"><h2>Tips</h2><div id="jtips"></div></div>
+    <div class="card" id="jmodel" style="display:none"><h2>3D model <small style="font-weight:normal;color:#666">(one finger turns, two fingers zoom)</small></h2><div id="v3d"></div><div class="row" style="margin-top:8px"><button class="btn light" id="vreset">Reset view</button><a class="btn alt" id="vdl" download>Download .ldr</a></div><div id="vmsg" style="font-size:13px;color:#555;margin-top:6px"></div></div>
+    <div class="card" id="jpics"></div>
+    <div class="card"><h2>Note</h2><textarea id="jnote" placeholder="what was special about this photo? (light, background, what went wrong)"></textarea><div class="row" style="margin-top:8px"><button class="btn alt" id="bSave">Save note</button><button class="btn light" id="bRerun">Run again</button><button class="btn light" id="bRerunNo">Run again without BiRefNet</button><button class="btn light" id="bDeq" style="display:none">Take out of the queue</button><button class="btn red" id="bDel">Delete</button></div>
+      <p style="font-size:13px;color:#555;margin:10px 0 4px">Photo lying on its side? Turn it and run again:</p><div class="row"><button class="btn light" id="bL">&#8634; Turn left</button><button class="btn light" id="bR">&#8635; Turn right</button><button class="btn light" id="b180">Turn 180&deg;</button></div></div>
+  </div>
+</main>
+<div id="live"><video id="vid" playsinline muted autoplay></video><div id="hud"></div><div id="livebar"><button class="btn" id="shutter">Take photo</button><button class="btn light" id="flashBtn">Flash: off</button><button class="btn light" id="liveClose">Close</button></div></div>
+<div id="toast"></div>
+<script type="module">
+const $ = s => document.querySelector(s); const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let timer = null, curJob = null, viewer = null;
+function toast(t, ms = 4000) { const e = $('#toast'); e.textContent = t; e.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => e.style.display = 'none', ms); }
+async function api(path, opt) { const r = await fetch(path, opt); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || r.statusText); return j; }
+const tipsHtml = a => (a || []).map(t => `<div class="tip ${t.level}">${t.level === 'ok' ? '&#10003;' : '&#9888;'} ${esc(t.text)}</div>`).join('') || '<div class="tip">none yet</div>';
+
+// ---- upload
+async function upload(blob, name, meta = '') {
+  toast('uploading ' + (blob.size / 1e6).toFixed(1) + ' MB ...', 60000);
+  try { const j = await api('/api/upload?name=' + encodeURIComponent(name) + '&meta=' + encodeURIComponent(meta) + ($('#noMask').checked ? '&mask=none' : ''), { method: 'POST', body: blob }); toast('queued'); location.hash = '#/job/' + j.id; }
+  catch (e) { toast('upload failed: ' + e.message, 8000); }
+}
+for (const id of ['inCam', 'inGal']) $('#' + id).onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) upload(f, f.name); };
+
+// ---- history
+async function showHome() {
+  $('#home').style.display = ''; $('#job').style.display = 'none'; stopViewer();
+  const draw = async () => {
+    const a = await api('/api/jobs').catch(() => null); if (!a) { $('#list').textContent = 'cannot reach the PC'; return; }
+    $('#list').innerHTML = a.map(j => `<a class="item" href="#/job/${j.id}"><img src="/data/${j.id}/thumb.jpg" alt=""><div class="t"><b>${esc(j.name)}</b> <span class="badge ${j.status}">${j.status}</span><small>${esc(j.created)}${j.bricks != null ? ' &middot; ' + j.bricks + ' bricks' : ''}</small><small>${esc(j.note)}</small></div></a>`).join('') || 'no photos yet';
+    if (a.some(j => ['queued', 'loading', 'running'].includes(j.status))) timer = setTimeout(draw, 3000);
+  };
+  clearTimeout(timer); draw();
+}
+
+// ---- one job
+async function showJob(id) {
+  $('#home').style.display = 'none'; $('#job').style.display = ''; clearTimeout(timer); if (curJob !== id) { curJob = id; stopViewer(); $('#jnote').value = ''; $('#jmodel').style.display = 'none'; $('#jnote').dataset.loaded = ''; }
+  let j; try { j = await api('/api/job/' + id); } catch (e) { if (/no such job/.test(e.message)) { curJob = null; location.hash = '#/'; return; } $('#jhead').innerHTML = 'cannot load the job: ' + esc(e.message); return; }
+  if (curJob !== id) return;
+  if (!$('#jnote').dataset.loaded) { $('#jnote').value = j.note || ''; $('#jnote').dataset.loaded = '1'; }
+  const r = j.result, base = '/data/' + id + '/'; $('#bDeq').style.display = j.status === 'queued' ? '' : 'none';
+  $('#jhead').innerHTML = `<h2>${esc(j.name)} <span class="badge ${j.status}">${j.status}</span></h2><div style="font-size:13px;color:#555">${esc(j.created)} &middot; ${j.size ? j.size[0] + ' x ' + j.size[1] : ''}${j.seconds ? ' &middot; ' + j.seconds + ' s' : ''}</div>` +
+    (['queued', 'loading', 'running'].includes(j.status) ? `<p>${esc(j.stage)} ...</p><img class="pic" src="${base}photo.jpg?v=${j.size}">` : '') +
+    (r ? `<div class="stats" style="margin-top:8px"><span>outlines</span><b>${r.outlines} (${r.named} named)</b><span>bricks</span><b>${r.bricks}</b><span>mask model</span><b>${r.mask === 'none' ? 'off (test)' : 'BiRefNet'}</b><span>dropped</span><b>${r.dropped}</b><span>overlaps</span><b>${r.overlaps}</b></div>` : '') +
+    (j.error ? `<pre>${esc(j.error)}</pre>` : '');
+  $('#jtips').innerHTML = (j.status === 'done' ? '<b>after the run</b>' + tipsHtml(j.tips) : '') + '<b>on the photo</b>' + tipsHtml(j.pre_tips);
+  $('#jpics').innerHTML = j.status === 'done' ? '<h2>Pictures</h2>' + ['photo', 'p1_mask', 'p2_outlines', 'p3_grid', 'p4_rebuild'].map(n => { const f = n === 'photo' ? 'photo.jpg' : n + '.png'; return `<a href="${base}${f}?v=${j.seconds}" target="_blank"><img class="pic" loading="lazy" src="${base}${f}?v=${j.seconds}"></a>`; }).join('') : '';
+  $('#jpics').style.display = j.status === 'done' ? '' : 'none';
+  if (j.status === 'done' && r && r.bricks && !viewer) startViewer(id);
+  if (['queued', 'loading', 'running'].includes(j.status)) timer = setTimeout(() => showJob(id), 2000);
+}
+$('#bSave').onclick = async () => { try { await api(`/api/job/${curJob}/note`, { method: 'POST', body: JSON.stringify({ note: $('#jnote').value }) }); toast('saved'); } catch (e) { toast(e.message); } };
+for (const [id, mask] of [['bRerun', 'birefnet'], ['bRerunNo', 'none']]) $('#' + id).onclick = async () => { try { await api(`/api/job/${curJob}/rerun`, { method: 'POST', body: JSON.stringify({ mask }) }); stopViewer(); $('#jmodel').style.display = 'none'; showJob(curJob); } catch (e) { toast(e.message); } };
+for (const [id, deg] of [['bL', -90], ['bR', 90], ['b180', 180]]) $('#' + id).onclick = async () => { try { await api(`/api/job/${curJob}/rotate`, { method: 'POST', body: JSON.stringify({ deg }) }); stopViewer(); $('#jmodel').style.display = 'none'; showJob(curJob); } catch (e) { toast(e.message); } };
+$('#bDeq').onclick = async () => { try { await api(`/api/job/${curJob}/dequeue`, { method: 'POST' }); toast('taken out of the queue'); showJob(curJob); } catch (e) { toast(e.message, 7000); } };
+$('#bDel').onclick = async () => { if (!confirm('Delete this photo and its result?' + ($('#jhead .badge.running, #jhead .badge.loading') ? ' It is running now: the run cannot be stopped, but its result is thrown away.' : ''))) return; const id = curJob; clearTimeout(timer); curJob = null; try { await api(`/api/job/${id}/delete`, { method: 'POST' }); location.hash = '#/'; } catch (e) { curJob = id; toast('delete failed: ' + e.message, 7000); showJob(id); } };
+
+// ---- 3D viewer (three.js from a CDN: the phone needs internet for it; the model and the parts library come from this PC)
+function stopViewer() { if (viewer?.renderer) { viewer.renderer.setAnimationLoop(null); viewer.renderer.dispose(); viewer.renderer.domElement.remove(); } viewer = null; }
+async function startViewer(id) {
+  $('#jmodel').style.display = ''; $('#vmsg').textContent = 'loading the 3D library ...'; $('#vdl').href = `/data/${id}/result.ldr`; $('#vdl').download = id + '.ldr'; viewer = { pending: true };
+  try {
+    const THREE = await import('three'); const { OrbitControls } = await import('three/addons/controls/OrbitControls.js'); const { LDrawLoader } = await import('three/addons/loaders/LDrawLoader.js');
+    if (curJob !== id) { viewer = null; return; }
+    const el = $('#v3d'); el.innerHTML = ''; const renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(devicePixelRatio); renderer.setSize(el.clientWidth, el.clientHeight); el.appendChild(renderer.domElement);
+    const scene = new THREE.Scene(); scene.background = new THREE.Color(0xf2f2f2); const camera = new THREE.PerspectiveCamera(40, el.clientWidth / el.clientHeight, 1, 20000);
+    const controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true; scene.add(new THREE.HemisphereLight(0xffffff, 0x888888, 1.6)); const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(300, 600, 800); scene.add(sun);
+    viewer = { renderer }; renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+    const loader = new LDrawLoader(); loader.setPartsLibraryPath('/ldraw/'); $('#vmsg').textContent = 'loading the model and its parts ...';
+    await loader.preloadMaterials('/ldraw/LDConfig.ldr'); const g = await loader.loadAsync(`/data/${id}/result.ldr`); if (curJob !== id) return;
+    g.rotation.x = Math.PI; scene.add(g);   // LDraw has y pointing down, three.js up
+    const box = new THREE.Box3().setFromObject(g), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3()); const d = Math.max(s.x, s.y) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))) * 1.3 + s.z;
+    const home = () => { controls.target.copy(c); camera.position.set(c.x, c.y, c.z + d); camera.far = d * 10; camera.updateProjectionMatrix(); controls.update(); }; home(); $('#vreset').onclick = home; $('#vmsg').textContent = '';
+  } catch (e) { $('#vmsg').textContent = 'could not show the model: ' + (e.message || e) + ' (the phone needs internet for the 3D library; the .ldr can still be downloaded)'; }
+}
+
+// ---- live guide: brightness, glare, sharpness and tilt while you aim. Needs HTTPS (the browser only gives out the camera and the sensors there). The limits are first guesses.
+let stream = null, liveTimer = null, ori = null, bestSharp = 1; const cv = document.createElement('canvas'); cv.width = 240; cv.height = 180;
+const onOri = e => { ori = { beta: e.beta, gamma: e.gamma }; };
+$('#btnLive').onclick = async () => {
+  if (!navigator.mediaDevices?.getUserMedia) { toast('The live guide needs HTTPS. Stop the server and start it with:  .venv/bin/python webapp/server.py --https  (then open the https:// address and accept the warning once).', 12000); return; }
+  try { if (window.DeviceOrientationEvent && DeviceOrientationEvent.requestPermission) await DeviceOrientationEvent.requestPermission(); } catch (e) { /* the tilt is optional */ }
+  try { stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' }, width: { ideal: 4032 }, height: { ideal: 3024 } }, audio: false }); } catch (e) { toast('no camera: ' + e.message, 8000); return; }
+  $('#vid').srcObject = stream; $('#live').style.display = 'flex'; addEventListener('deviceorientation', onOri); bestSharp = 1; liveTimer = setInterval(measure, 500);
+};
+function closeLive() { flashOn = false; $('#flashBtn').textContent = 'Flash: off'; clearInterval(liveTimer); removeEventListener('deviceorientation', onOri); if (stream) stream.getTracks().forEach(t => t.stop()); stream = null; $('#live').style.display = 'none'; }
+$('#liveClose').onclick = closeLive;
+// The phone's flash as a steady light (the "torch" setting of the camera track). It is not a standard setting: some phones/browsers have it, some do not, so it is tried and the answer shown.
+$('#flashBtn').onclick = async () => {
+  const t = stream && stream.getVideoTracks()[0]; if (!t) return;
+  try { await t.applyConstraints({ advanced: [{ torch: !flashOn }] }); flashOn = !flashOn; $('#flashBtn').textContent = 'Flash: ' + (flashOn ? 'on' : 'off'); }
+  catch (e) { toast('This phone or browser does not let a web page switch the flash on (' + (e.name || e) + '). Use the Camera button and turn the flash on in the camera app instead.', 9000); }
+};
+function measure() {
+  const v = $('#vid'); if (!v.videoWidth) return; const x = cv.getContext('2d', { willReadFrequently: true }); x.drawImage(v, 0, 0, cv.width, cv.height); const d = x.getImageData(0, 0, cv.width, cv.height).data, n = cv.width * cv.height, W = cv.width;
+  const gr = new Float32Array(n); let sum = 0, clip = 0; for (let i = 0; i < n; i++) { const l = 0.299 * d[4 * i] + 0.587 * d[4 * i + 1] + 0.114 * d[4 * i + 2]; gr[i] = l; sum += l; if (l >= 250) clip++; }
+  let m = 0, m2 = 0, k = 0; for (let y = 1; y < cv.height - 1; y++) for (let xx = 1; xx < W - 1; xx++) { const i = y * W + xx, lap = 4 * gr[i] - gr[i - 1] - gr[i + 1] - gr[i - W] - gr[i + W]; m += lap; m2 += lap * lap; k++; }
+  const mean = sum / n, cl = clip / n, sharp = m2 / k - (m / k) ** 2; bestSharp = Math.max(bestSharp * 0.995, sharp);   // the best sharpness seen lately; a much lower value means soft focus or a moving phone
+  const t = (ok, txt) => `<div class="${ok ? 'ok' : 'warn'}">${ok ? '&#10003;' : '&#9888;'} ${txt}</div>`;
+  let h = t(mean >= 70 && mean <= 190, `brightness ${mean.toFixed(0)}${mean < 70 ? ': dark, add light from the side' : mean > 190 ? ': too bright' : ''}`) + t(cl <= 0.03, `glare ${(cl * 100).toFixed(1)}%${cl > 0.03 ? ': turn the tower or the light, flash off' : ''}`) + t(sharp >= 0.5 * bestSharp, `sharpness ${sharp.toFixed(0)}${sharp < 0.5 * bestSharp ? ': soft or moving, hold still, tap to focus' : ''}`);
+  if (ori && ori.beta != null) {   // works held either way (portrait or landscape): from the sensor angles, where the camera points and where "up" is on the screen
+    const r = Math.PI / 180, cb = Math.cos(ori.beta * r), sb = Math.sin(ori.beta * r), cg = Math.cos(ori.gamma * r), sg = Math.sin(ori.gamma * r);
+    const pitch = Math.asin(Math.max(-1, Math.min(1, -cb * cg))) / r;   // the camera looks along the back of the phone: +up, -down, 0 = straight at the tower
+    const roll = Math.atan2(-cb * sg, sb) / r, dev = ((roll + 45 + 360) % 90) - 45;   // sideways lean: how far world-up is from the screen's up or side edge (0 = level, in portrait or landscape)
+    h += t(pitch <= 10 && pitch >= -75, `aim: the camera points ${Math.abs(pitch).toFixed(0)}&deg; ${pitch < 0 ? 'down' : 'up'}${pitch > 10 ? ': looking up at the tower, shoot from above instead' : pitch < -75 ? ': almost straight down, the front of the tower is not visible' : ' (from above is fine)'}`);   // shooting from above is the normal way for this set (the Fusion app does it too); only looking up or straight down is flagged. Limits are guesses.
+    h += Math.abs(pitch) < 60 ? t(Math.abs(dev) <= 3, `lean: ${Math.abs(dev).toFixed(0)}&deg; off level${Math.abs(dev) > 3 ? ', hold the phone straight' : ''}`) : '<div>lean: point the camera at the tower to read it</div>';
+  } else h += '<div>tilt sensor not available</div>';
+  $('#hud').innerHTML = h;
+}
+// The camera frame can arrive lying on its side: a PORTRAIT frame (taller than wide) is in the phone's own frame, so if the phone is held sideways the tower is sideways in it. A landscape frame is taken as already upright.
+// The turn comes from the tilt sensor (where world-up is in the phone's frame), not from the screen, so it also works with the screen's auto-rotate locked. One phone tested (not yet with this version); what was used is stored with the photo (meta) to debug it.
+let lastMeta = '', flashOn = false;
+function frameTurn(v) {   // degrees clockwise to turn the frame (0, 90, -90 or 180)
+  let turn = 0, roll = null; const A = (screen.orientation && screen.orientation.angle) || 0;
+  if (v.videoHeight > v.videoWidth && ori && ori.beta != null) { const r = Math.PI / 180, cb = Math.cos(ori.beta * r); roll = Math.atan2(-cb * Math.sin(ori.gamma * r), Math.sin(ori.beta * r)) / r; if (Math.hypot(cb * Math.sin(ori.gamma * r), Math.sin(ori.beta * r)) > 0.5) turn = Math.abs(roll) > 135 ? 180 : roll > 45 ? -90 : roll < -45 ? 90 : 0; }   // world-up to the right in the frame: counter-clockwise; flat on a table (cb near 1): no turn
+  lastMeta = JSON.stringify({ frame: [v.videoWidth, v.videoHeight], screen: [innerWidth, innerHeight], flash: flashOn, angle: A, roll: roll == null ? null : Math.round(roll), turn, beta: ori && Math.round(ori.beta), gamma: ori && Math.round(ori.gamma) }); return turn;
+}
+$('#shutter').onclick = () => {
+  const v = $('#vid'); if (!v.videoWidth) return; const W = v.videoWidth, H = v.videoHeight, turn = frameTurn(v), c = document.createElement('canvas'); c.width = Math.abs(turn) === 90 ? H : W; c.height = Math.abs(turn) === 90 ? W : H;
+  const x = c.getContext('2d'); x.translate(c.width / 2, c.height / 2); x.rotate(turn * Math.PI / 180); x.drawImage(v, -W / 2, -H / 2);
+  c.toBlob(b => { closeLive(); upload(b, 'live_' + Date.now() + '.jpg', lastMeta); }, 'image/jpeg', 0.95);
+};
+
+// ---- routing
+function route() { clearTimeout(timer); const m = location.hash.match(/^#\/job\/([\d-]+)$/); if (m) showJob(m[1]); else { curJob = null; showHome(); } }
+addEventListener('hashchange', route); route();
+</script></body></html>
